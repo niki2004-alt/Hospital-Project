@@ -1,0 +1,625 @@
+.logo {
+    font-style: italic;
+}
+
+#nav {
+    margin-top: 90px !important;
+    margin-bottom: 20px;
+}
+
+.main-content {
+    margin-top: 105px;
+}
+
+#logo1 {
+    font-size: 29px;
+    font-weight: bold;
+}
+
+
+.dropdown-menu {
+    --bs-dropdown-link-hover-bg: none !important;
+}
+
+.dropdown-menu:hover {
+    --bs-dropdown-link-hover-bg: none !important;
+}
+
+/* some resets */
+* {
+    padding: 0;
+    margin: 0;
+
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    font-size: 1.6rem;
+    line-height: 1.6;
+    overflow-x: hidden;
+    font-family: var(--poppins-font);
+}
+
+
+img {
+    width: 100%;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--dark-color);
+}
+
+body {
+    background-color: var(--primary-bg);
+}
+
+
+
+.container-fluid .h {
+    height: 100px;
+}
+
+.header-info .info-item {
+    font-size: 15px;
+}
+
+.logo img {
+
+    margin-bottom: 30px;
+}
+
+nav {
+    background-color: #a7e0f2;
+}
+
+nav .nav-link {
+    color: black !important;
+    font-size: 18px;
+}
+
+
+nav ul li {
+    margin: 5px 30px;
+    margin-left: 40px;
+    /* Remove left margin */
+}
+
+
+nav .dropdown-menu {
+    background-color: #a7e0f2;
+    width: auto;
+    /* Set width to auto to fit content */
+    max-width: 200px;
+    /* Optional: limit max width */
+    left: 60%;
+    /* Center the dropdown menu */
+    transform: translateX(-10%);
+    /* Adjust position to center */
+}
+
+.dropdown-menu .dropdown-item {
+    display: flex;
+    justify-content: flex-start;
+    margin-left: -50px;
+    color: black !important;
+    padding: 10px 50px;
+}
+
+/* Remove blue focus color */
+.navbar .dropdown-menu .dropdown-item:focus {
+    background-color: transparent;
+    color: inherit;
+
+}
+
+
+nav ul li a {
+    color: black;
+    /* Normal text color */
+    text-decoration: none;
+    /* Remove underline from links */
+    font-size: 18px;
+    /* Set font size */
+}
+
+/* Hover effect for navigation links */
+nav ul li a:hover {
+    text-decoration: underline;
+    /* Optional: Underline on hover */
+}
+
+.header-info .header-info {
+    margin-right: 20px;
+}
+
+#search-bar {
+    width: 250px;
+}
+
+#search {
+    background-color: white;
+
+}
+
+#search:hover {
+
+    color: #000 !important;
+}
+
+/* Basic styling for icons */
+.search-icon,
+.phone-icon,
+.email-icon {
+    transition: all 0.3s ease-in-out;
+    color: #000;
+    /* Default icon color */
+}
+
+
+/* Hover effect for the search icon */
+.search-icon:hover {
+    color: #007bff;
+    /* Change color on hover */
+    transform: scale(1.2);
+    /* Slightly increase size */
+}
+
+/* Hover effect for the phone icon */
+.phone-icon:hover {
+    color: #28a745;
+    /* Change color to green */
+    transform: scale(1.2);
+    /* Slightly increase size */
+}
+
+/* Hover effect for the email icon */
+.email-icon:hover {
+    color: #dc3545;
+    /* Change color to red */
+    transform: scale(1.2);
+    /* Slightly increase size */
+}
+
+/* Hover effect for the calendar icon */
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.navbar .navbar-toggler {
+    padding: 0.5rem 1rem;
+    /* Increase padding for a larger button */
+    border: none;
+    /* Remove border for a cleaner look */
+    font-size: 1.2rem;
+    /* Increase font size for better visibility */
+}
+
+.navbar .navbar-toggler-icon {
+    width: 30px;
+    /* Increase the width of the icon */
+    height: 30px;
+    /* Increase the height of the icon */
+    background-size: 30px 30px;
+    /* Adjust the background size */
+}
+
+/* Optional: Add hover effect for better interaction */
+.navbar .navbar-toggler:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+    /* Slight background color on hover */
+    border-radius: 5px;
+    /* Rounded corners */
+}
+
+
+/* Responsive styling for screens up to 1149px */
+@media (max-width: 1149px) {
+
+    /* Adjust navbar width */
+    #nav .navbar-collapse {
+        min-width: 85%;
+    }
+
+    /* Navbar items alignment */
+    nav ul li {
+        margin: 5px 0;
+    }
+
+    nav ul li a {
+        color: black;
+        /* Default text color */
+        font-size: 16px;
+        text-align: left;
+    }
+
+    /* Dropdown menu adjustments */
+    nav .dropdown-menu {
+        max-width: 100%;
+        left: 10%;
+        transform: translateX(0);
+    }
+
+    .dropdown-menu .dropdown-item {
+        justify-content: flex-start;
+        margin-left: 0;
+        padding: 8px 16px;
+    }
+
+    /* Adjust search bar */
+    #search-bar {
+        width: 80%;
+        font-size: 0.9rem;
+    }
+
+    #search {
+        padding: 0.3rem 0.5rem;
+    }
+
+    .phone-icon,
+    .email-icon {
+        font-size: 20px;
+    }
+
+    /* Responsive margin for icons */
+    .search-icon,
+    .phone-icon,
+    .email-icon {
+        margin-right: 10px;
+    }
+}
+
+/* Remove blue focus color */
+.navbar .dropdown-menu .dropdown-item:focus {
+    background-color: transparent;
+    color: inherit;
+}
+
+/* Hover effects for navigation links */
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+#search {
+    background-color: white;
+}
+
+#search:hover {
+    color: #000 !important;
+}
+
+/* Icon styling and hover effects */
+.search-icon,
+.phone-icon,
+.email-icon {
+    transition: all 0.3s ease-in-out;
+    color: #000;
+}
+
+.search-icon:hover {
+    color: #007bff;
+    transform: scale(1.2);
+}
+
+.phone-icon:hover {
+    color: #28a745;
+    transform: scale(1.2);
+}
+
+.email-icon:hover {
+    color: #dc3545;
+    transform: scale(1.2);
+}
+
+main {
+    width: auto;
+    height: 150px;
+    background-color: white;
+}
+
+.margintop15 {
+    margin-top: 20px !important;
+}
+/* FAQ Section */
+.col-sm-12 .title {
+    font-family: Arial, sans-serif;
+    color: #4a90e2; /* A soothing blue color for the title */
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-top: 20px;
+    position: relative;
+}
+
+.col-sm-12 .title hr {
+    width: 60px;
+    height: 3px;
+    background-color: #4a90e2;
+    border: none;
+    margin: 10px auto;
+}
+
+.container {
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.quote blockquote {
+    padding: 20px;
+    border-left: 5px solid #4a90e2;
+    background-color: #f4f9ff; /* Light background for readability */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    border-radius: 5px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.quote blockquote:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.quote p {
+    margin: 0;
+}
+
+.quote p strong {
+    font-size: 2rem;
+    color: #4a90e2;
+}
+
+.quote .mm-font.mm3 {
+    font-family: 'Arial', sans-serif;
+    color: #555;
+    font-size: 1.6rem;
+    line-height: 1.6;
+    margin-top: 8px;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .col-sm-12 .title {
+        font-size: 1.5rem;
+    }
+    .quote blockquote {
+        padding: 15px;
+    }
+}
+
+
+/* General Footer Styles */
+footer {
+    font-size: 10px;
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+    flex: 1;
+    margin: 10px;
+}
+
+.footer-left h2,
+.footer-center h2,
+.footer-right h2 {
+    font-size: 2.1rem;
+}
+
+.footer-left p,
+.footer-right p {
+    font-size: 1.8rem;
+}
+
+.footer-center ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-center ul li {
+    margin-bottom: 10px;
+}
+
+.footer-center ul li a {
+    color: #fff;
+    font-size: 1.6rem;
+    text-decoration: none;
+}
+
+.footer-center ul li a:hover {
+    text-decoration: underline;
+}
+
+.map iframe {
+    width: 100%;
+    height: auto;
+    border: none;
+}
+
+
+.footer-icons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-icons .copyright {
+
+    font-size: 1.5rem;
+}
+
+.footer-icons a {
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+.footer-icons .fa-telegram:hover {
+    color: rgb(74, 149, 240);
+}
+
+.footer-icons .fa-facebook-messenger:hover {
+    color: rgb(14, 53, 245);
+}
+
+
+
+/* Additional styles for the form */
+.form-group {
+    margin-bottom: 1rem;
+    /* Adjust margin for form groups */
+}
+
+.form-control {
+    border-radius: 8px;
+    /* Rounded input fields */
+}
+
+
+
+/* Responsive adjustments */
+
+@media (max-width: 1149px) {
+
+    nav ul li {
+        margin: 5px 20px;
+        margin-left: 10px;
+        /* Remove left margin */
+
+    }
+
+    nav .dropdown-menu {
+        background-color: #a7e0f2;
+        width: auto;
+        /* Set width to auto to fit content */
+        max-width: 150px;
+        /* Optional: limit max width */
+        left: 70%;
+        /* Center the dropdown menu */
+        transform: translateX(-10%);
+        /* Adjust position to center */
+    }
+
+    #search-bar {
+        width: 80%;
+    }
+
+    footer {
+
+        margin-top: 0px;
+        width: auto;
+    }
+
+
+}
+
+@media (max-width: 1024px) {
+
+    #emergency {
+        height: 170px;
+    }
+
+    #emergency p {
+        margin-top: 10px;
+        line-height: 1.3em;
+        font-size: 14.9px;
+        font: bold;
+    }
+
+    footer {
+        margin-top: 80px;
+    }
+
+    .form-control {
+        font-size: 0.9rem;
+        /* Smaller font size for inputs */
+    }
+
+}
+
+@media (max-width: 800px) {
+
+    footer {
+        margin-top: 250px;
+        width: auto;
+    }
+}
+
+@media (max-width: 768px) {
+
+    footer {
+        width: auto;
+        margin-top: 10px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-left,
+    .footer-center,
+    .footer-right {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .map iframe {
+        width: 100%;
+        height: 200px;
+    }
+
+    .footer-icons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+
+@media (max-width: 486px) {
+
+    footer {
+        width: auto;
+
+    }
+}
+
+/* Media Queries */
+@media(min-width: 450px) {
+    .logo img {
+        size: 10px;
+    }
+}

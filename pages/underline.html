@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospital Title Underline</title>
+  <style>
+    .hospital-title {
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      position: relative;
+      color: darkred;
+    }
+
+    .hospital-title::before,
+    .hospital-title::after {
+      content: '';
+      position: absolute;
+      top: 100%; /* Positioned below the text */
+      width: 40px;
+      height: 2px;
+      background-color: darkred;
+    }
+
+    .hospital-title::before {
+      left: calc(50% - 60px);
+    }
+
+    .hospital-title::after {
+      right: calc(50% - 60px);
+    }
+
+    .decorative-line {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 8px;
+    }
+
+    .decorative-line .line {
+      height: 2px;
+      background-color: darkred;
+      flex: 1;
+    }
+
+    .decorative-line .leaf {
+      width: 20px;
+      height: 20px;
+      background: url('data:image/svg+xml,%3Csvg xmlns%3D%22http%3A//www.w3.org/2000/svg%22 viewBox%3D%220 0 24 24%22 fill%3D%22darkred%22%3E%3Cpath d%3D%22M12 2c1.66 0 3.21.67 4.39 1.76l1.06 1.03C17.89 4.44 18 4.7 18 5v.05c0 2.19-1.02 4.24-2.81 5.61-.58.44-.74 1.23-.38 1.86l.56 1.06c.34.65.14 1.45-.45 1.85l-.78.53C12.97 16.76 10.55 17 8 17s-4.97-.24-6.14-.64l-.78-.53c-.59-.4-.79-1.2-.45-1.85l.56-1.06c.36-.63.2-1.42-.38-1.86C1.02 9.29 0 7.24 0 5.05V5c0-.3.11-.56.3-.76L1.36 3.76C2.54 2.67 4.09 2 5.75 2H12zm4.88 5.59l-1.44-1.38c-.16-.16-.26-.38-.26-.62 0-.23.1-.45.26-.62l1.44-1.38c.12-.11.18-.26.18-.41 0-.15-.06-.3-.18-.41l-1.44-1.38c-.16-.16-.26-.38-.26-.62 0-.23.1-.45.26-.62L12 .22c-.16-.16-.26-.38-.26-.62 0-.23.1-.45.26-.62z%22/%3E%3C/svg%3E');
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+  </style>
+</head>
+<body>
+
+<h2 class="hospital-title">Hospital Name</h2>
+<div class="decorative-line">
+  <div class="leaf"></div>
+  <div class="line"></div>
+  <div class="leaf"></div>
+</div>
+
+</body>
+</html>

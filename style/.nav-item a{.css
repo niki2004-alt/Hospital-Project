@@ -1,0 +1,13 @@
+.nav-item a{
+    padding: 0.5em 0;
+}
+
+nav .nav-link {
+    color: black !important;
+    font-size: 20px !important;
+    font-weight: 700;
+}
+nav .nav-link:hover {
+     color: rgb(62, 159, 238) !important;
+
+}

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collapsible Content via Navbar Brand</title>
+
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,0,0">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../style/contact.css">
+    <!-- Include Flatpickr CSS and JS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="../style/FAQ.CSS">
+
+</head>
+
+<body>
+
+    <div class="warp">
+        <header>
+            <div class="container-fluid header fixed-top  bg-white w-100 m-0">
+                <div class="d-flex  justify-content-between h align-items-center">
+                    <div class="logo d-flex align-items-center">
+                        <img src="../images/cross.webp" alt="Logo"
+                            style="height: 35px; width: 30px; margin-right: 0px;">
+                        <h1 class="m-0" id="logo1">Healthy Life</h1>
+                    </div>
+
+                    <div class="header-info d-flex">
+                        <div class="info-item d-flex align-items-center me-3">
+                            <i class="fa fa-phone me-2 animated-icon" style="font-size:25px"></i>
+                            <p><b>EMERGENCY</b><br>09-755 512 445</p>
+                        </div>
+                        <div class="info-item d-flex align-items-center me-3">
+                            <i class="fa fa-clock me-2 animated-icon" style="font-size:25px"></i>
+                            <p><b>WORK HOUR</b><br>24 HOURS</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <nav class="navbar fixed-top  navbar-expand-lg" id="nav">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon "></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-2 ">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="../index_final.html">Home</a>
+                        </li>
+
+                        <!-- About with Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                About
+                            </a>
+                            <ul class="dropdown-menu m-0 color-none" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item d-lg-block" href="./NewsNEvents.html">New & Event</a></li>
+                                <li><a class="dropdown-item" href="./HealthPractial2.html">Health Practial</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./service.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./contact1.html">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">FAQ</a>
+                        </li>
+                    </ul>
+                    <!-- Search bar with icon -->
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" id="search-bar" type="search" placeholder="Search services"
+                            aria-label="Search">
+                        <button class="btn btn-outline-success" id="search" type="button">Search</button>
+                        <i class="fa fa-phone ms-3 phone-icon" style="font-size:24px"></i>
+                        <i class="fa fa-envelope ms-3 email-icon" style="font-size:24px"></i>
+                    </form>
+
+                    <script>
+                        // Service names stored in an array with their corresponding URLs
+                        const services = [
+                            { name: "Cardiologists", url: "service.html" },
+                            { name: "General Physicians", url: "service.html" },
+                            { name: "Pediatrics", url: "service.html" },
+                            // Add more services with URLs as objects here
+                        ];
+
+                        // Function to search and redirect to the relevant page
+                        document.getElementById('search').addEventListener('click', function (event) {
+                            event.preventDefault(); // Prevent form submission
+                            const query = document.getElementById('search-bar').value.toLowerCase();
+
+                            // Find the service that matches the search query
+                            const matchedService = services.find(service =>
+                                service.name.toLowerCase() === query // Exact match
+                            );
+
+                            // If a match is found, redirect to the corresponding page
+                            if (matchedService) {
+                                window.location.href = matchedService.url;
+                            } else {
+                                alert('No service found. Please check your search term.'); // Optional: show an alert
+                            }
+                        });
+                    </script>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <main>
+    </main>
+    <div class="col-sm-12">
+        <h1 class="title">
+            FAQ
+            <hr>
+        </h1>
+    </div>
+    <div class="container">
+        <div class="row margintop15">
+            <div class="quote col-sm-12">
+                <blockquote>
+                    <p><strong>Booking Service</strong></p>
+                    <p class="mm-font mm3">ပြင်ပလူနာဌာနတွင် လူနာများပိုမိုအဆင်ပြေနိုင်စေရန် –<br />
+                        လူကိုယ်တိုင် Booking လာယူလျှင် &#8211; (၂)ပတ်<br />
+                        ဖုန်းဖြင့် Booking ယူလျှင် &#8211; (၂)ပတ်<br />
+                        ဆေးရုံဆင်းလူနာ Booking Service ယူလျှင် &#8211; (၁)လ ကြို၍ Booking ထည့်ပေးလျက်ရှိပါသည်။</p>
+                </blockquote>
+                <blockquote>
+                    <p><strong class="mm-font mm3">Ultrasound ရိုက်မည်ဆိုလျှင် Booking ယူရပါသလား ?</strong></p>
+                    <p class="mm-font mm3">4D Ultrasound, Mamogram, TVS (မွေးလမ်းကြောင်းမှ Ultrasound
+                        ရိုက်ခြင်းမှအပကျန်အစိတ်အပိုင်းများကိုရိုက်မည်ဆိုလျှင် Booking ယူရန်မလိုပါ။<br />
+                        မိမိရိုက်မည့်အထူးကုဆရာဝန်ကြီးများ OPD ထိုင်ချိန်ရှိ၊ မရှိကို အာရှတော်ဝင် Ph: (01) 7 538055&nbsp;
+                        , 𝟎𝟗 𝟕𝟕𝟖 𝟕𝟕𝟖 𝟖𝟖𝟓 သို့ ဆက်သွယ်မေးမြန်းနိုင်ပါသည်။</p>
+                </blockquote>
+                <blockquote>
+                    <p><strong class="mm-font mm3">အထူးကုဆရာဝန်ကြီးများနှင့်ပြသရန် Booking ဘယ်လိုယူရပါသလဲ ? </strong>
+                    </p>
+                    <p class="mm-font mm3">လူကိုယ်တိုင်ဖြစ်စေ၊ ဖုန်းဖြင့်ဖြစ်စေ (၂)ပတ်ကြိုတင်၍ ယူနိုင်ပါသည်။ (01)
+                        7538055 , 𝟎𝟗 𝟕𝟕𝟖 𝟕𝟕𝟖 𝟖𝟖𝟓, 𝟎𝟗 𝟕𝟔𝟓 𝟔𝟑𝟖 𝟖𝟓𝟒, 𝟎𝟗 𝟗𝟕𝟏 𝟖𝟎𝟒 𝟕𝟎𝟓
+                        သို့ဆက်သွယ်၍ booking ယူနိုင်ပါသည်။</p>
+                    <p class="mm-font mm3">ViberPh: (+959) 971804705 ဖြင့် အနည်းဆုံးဆေးခန်းပြသမည့် ရက်ထက် (၃)ရက်ကြိုတင်၍
+                        Booking ပေးနိုင်ပါသည်<br />
+                        Booking ယူမည်ဆိုပါက ပြသမည့်ရက်ကိုတစ်ရက်ကြိုတင်၍ နံနက် (၆)နာရီမှစ၍ Booking ယူ၍ရပါသည်။</p>
+                </blockquote>
+                <blockquote>
+                    <p><strong class="mm-font mm3">Medical Check-up လုပ်မည်ဆိုလျှင် ဘယ်ကိုဆက်သွယ်ရပါမလဲ ? </strong></p>
+                    <p class="mm-font mm3">Medical Check-up လုပ်မည်ဆိုလျှင် အသက်အရွယ်အလိုက် Program များရှိပါသည်။
+                        ရာသီအလိုက် Package Promotion တွေလဲရှိလို့ အသေးစိတ်စုံစမ်းမေးမြန်းလိုပါက (01) 7&nbsp; 538055,
+                        𝟬𝟵 𝟰𝟰𝟯 𝟵𝟵𝟯 𝟳𝟯𝟳, 𝟎𝟗 𝟕𝟔𝟓 𝟒𝟎𝟖 𝟔𝟎𝟒 သို့ဆက်သွယ်၍ရပါသည်။</p>
+                </blockquote>
+                <blockquote>
+                    <p><strong class="mm-font mm3">ဆေးရုံတက်မည်ဆိုလျှင် အခန်း Booking ယူရပါသလား ?</strong></p>
+                    <p class="mm-font mm3">ဆေးရုံတက်မည်ဆိုလျှင် အခန်း Booking ယူရန်မလိုပါ။
+                        အသေးစိတ်စုံစမ်းမေးမြန်းလိုပါက(01) 7 538055 , 𝟎𝟗 𝟕𝟕𝟖 𝟕𝟕𝟖 𝟖𝟖𝟓 သို့ ဆက်သွယ်နိုင်ပါသည်။
+                    </p>
+                </blockquote>
+                <blockquote>
+                    <p><strong class="mm-font mm3">ဆေးရုံရှိလူနာခန်းအမျိုးအစားများနှင့်
+                            ဈေးနှုန်းများသိရှိလိုပါသည်။</strong></p>
+                    <p class="mm-font mm3">မင်္ဂလာပါရှင်။ လူနာခန်းအမျိုးအစားများနှင့်
+                        ပတ်သက်၍အသေးစိတ်ရှင်းပြပေးလိုပါသဖြင့်<br />
+                        &nbsp;(01)7 538055 ,𝟎𝟗 𝟕𝟕𝟖 𝟕𝟕𝟖 𝟖𝟖𝟓 &nbsp; သို့ဆက်သွယ်မေးမြန်းပေးစေလိုပါသည်။</p>
+                    <p class="mm-font mm3">ကျေးဇူးတင်ပါသည်။</p>
+                </blockquote>
+                <blockquote>
+                    <p><strong class="mm-font mm3">ဆေးခန်းပြလျှင်ဖြစ်စေ၊ ဆေးရုံတက်လျှင်ဖြစ်စေ Insurance သုံးလို့ရပါသလား
+                            ?</strong></p>
+                    <p class="mm-font mm3">အာရှတော်ဝင်ဆေးရုံနှင့် ချိတ်ဆက်ထားသော Insurance Company
+                        များ၏လူနာများအားသက်ဆိုင်ရာ Insurance Company မှ ချမှတ်ပြဌာန်းထားသောအချက်အလက်များနှင့်အညီ
+                        ဝန်ဆောင်မှုပေးလျက်ရှိပါ သည်။</p>
+                </blockquote>
+                <blockquote>
+                    <p><strong class="mm-font mm3">Member Card လုပ်လို့ရပါသလား။ Member ဝင်ရန်ဘာလိုအပ်သလဲ။</strong></p>
+                    <p class="mm-font mm3">Silver, Gold &amp; Platinum : Member Card (၃)မျိုးရှိပါသည်။ Member ဝင်ရန်
+                        ဓါတ်ပုံနှစ်ပုံ၊ မှတ်ပုံတင် မိတ္တူ၊ Member Card တွင်ထည့်သွင်းမည့်မိသားစုဝင်အမည်ပါသော
+                        သန်းခေါင်စာရင်းမိတ္တူလိုအပ်ပါသည်။ အသေးစိတ်ရှင်းပြပေးလိုပါသဖြင့် (01) 7538055 , 𝟎𝟗 𝟕𝟕𝟖
+                        𝟕𝟕𝟖 𝟖𝟖𝟓 သို့ ဆက်သွယ်မေးမြန်းပေးစေလိုပါသည်။ ကျေးဇူးတင်ပါသည်။</p>
+                </blockquote>
+                <blockquote>
+                    <p><strong class="mm-font mm3">ဆေးရုံနှင့်ပတ်သက်၍ ကျေနပ်မှုမရှိလျှင်
+                            ဘယ်ကိုဆက်သွယ်ပြောကြားရမလဲ။</strong></p>
+                    <p class="mm-font mm3">ဆေးရုံနှင့် ပတ်သက်၍ ကျေနပ်မှုမရှိလျှင် (+959) 443993339 (မနက်
+                        ၈း၃၀နာရီမှညနေ၅း၀၀နာရီ)၊ ရုံးချိန်ပြင်ပ(01) 7538055 (Ext: 3333) ဆက်သွယ်နိုင်ပါသည်။</p>
+                </blockquote>
+                <blockquote>
+                    <p><strong class="mm-font mm3">4D Ultrasound ကို ကိုယ်ဝန်ဘယ်နှစ်လမှစပြီး ရိုက်လို့ရပါသလဲ ?</strong>
+                    </p>
+                    <p class="mm-font mm3">4D Ultrasound ကို ကိုယ်ဝန် (၅)လအထက်မှ စရိုက်လို့ရပါသည်။<br />
+                        အသေးစိတ်သိရှိလိုပါက Hunt Line Ph: (01) 7538055,&nbsp; 𝟎𝟗 𝟕𝟕𝟖 𝟕𝟕𝟖 𝟖𝟖𝟓
+                        ကိုဆက်သွယ်နိုင်ပါသည်။</p>
+                </blockquote>
+                <blockquote>
+                    <p><strong class="mm-font mm3">Patient အရေးကြီး၊ အရေးပေါ်ဖြစ်နေပါက ဘယ်ဆရာဝန်နှင့် ပြလို့ရပါသလဲ
+                            ?</strong></p>
+                    <p class="mm-font mm3">Patient ရောဂါအခြေအနေမေးပြီး EMO နှင့်ပြသရန် EMERGENCY သို့
+                        လာရောက်ဆွေးနွေးသင့်ပါသည်။<br />
+                        အသေးစိတ်သိရှိလိုပါက Hunt Line Ph: (01) 7538055 ကိုဆက်သွယ်နိုင်ပါသည်။</p>
+                </blockquote>
+                <blockquote>
+                    <p><strong class="mm-font mm3">Dental ဘယ်ဆရာဝန်များထိုင်ပါသလဲ ?</strong></p>
+                    <p class="mm-font mm3">OPD Doctor List တွင် ဝင်ရောက်ကြည့်ရုပြီး Booking ယူလိုပါက Hunt Line Ph:
+                        (+959) 255255533, (+959) 255255544 သို့ ဆက်သွယ်နိုင်ပါသည်။</p>
+                </blockquote>
+                <blockquote>
+                    <p><strong class="mm-font mm3">ဆရာဝန်ကြီးစမ်းသပ်ခ ဘယ်လောက်ယူပါသလဲ ?</strong></p>
+                    <p class="mm-font mm3">ဆရာဝန်ကြီးများ၏စမ်းသပ်ခသည် တစ်ဦးနှင့်တစ်ဦးယူသည့်နှုန်းတူညီမှုမရှိပါ။<br />
+                        အသေးစိတ်သိရှိလိုပါက Hunt Line Ph: (01) 7538055 , 𝟎𝟗 𝟕𝟕𝟖 𝟕𝟕𝟖 𝟖𝟖𝟓
+                        သို့ဆက်သွယ်နိုင်ပါသည်။</p>
+                </blockquote>
+                <blockquote>
+                    <p><strong class="mm-font mm3">ဆရာဝန်ကြီးရောက်ပြီလား (မိမိပြသမည့်) ဆရာဝန်အမည်ကို
+                            မေးမြန်းနိုင်ပါသည်။</strong></p>
+                    <p class="mm-font mm3">ဆရာဝန်ကြီးရောက်၊ မရောက် နှင့် လူနာဦးရေ ဘယ်နှယောက်ပြီးသွားကြောင်းကို
+                        သက်ဆိုင်ရာ Extension နံပါတ်များကို စုံစမ်းမေးမြန်းနိုင်ပါသည်ရှင်။ ကျေးဇူးတင်ပါသည်။<br />
+                        Hunt Line Ph: (01) 7538055</p>
+                    <p class="mm-font mm3">AR I &#8211; (Ext: 1104, 1105)<br />
+                        AR II &#8211; (Ext: 2106, 2107)</p>
+                    <p class="mm-font mm3">AR III- (Ext: 75688, 75699)<br />
+                        3rd Floor &#8211; (Ext: 2023, 2314)</p>
+                </blockquote>
+
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="footer-letter">
+                    <h2>LOGO Hospital Name</h2>
+                    <p>Leading the way in medical excellence with trusted and compassionate care,<br>ensuring the
+                        highest standards of treatment for your well-being.</p>
+                </div>
+            </div>
+            <div class="footer-center">
+                <h2>IMPORTANT LINKS</h2>
+                <ul>
+                    <li><a href="#">APPOINTMENT</a></li>
+                    <li><a href="#">SERVICE</a></li>
+                    <li><a href="#">ABOUT US</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-right">
+                <h2>Contact Us</h2>
+                <p>Call: 09235888200</p>
+                <p>E-mail: <a href="mailto:EPDAcademy@gmail.com">EPDAcademy@gmail.com</a></p>
+                <p>Address: Bahan, Yuzana Tower</p>
+                <div class="map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15277.629479075264!2d96.14424743157556!3d16.806134985116298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1ed3dbd488633%3A0x1e0ee7ac1788094c!2sYUZANA%20TOWER!5e0!3m2!1sen!2smm!4v1721320210397!5m2!1sen!2smm"
+                        width="230" height="150" style="border:1px; margin-right: 300px; color: whitesmoke;"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="footer-icons">
+            <p class="copyright">&copy;2024 All Rights Reserved To Hospital Name</p>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-facebook-messenger"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+    </footer>
+    <!-- Add Bootstrap CSS and JS -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./style/service.js"></script>
+    <script src="./style/serviceonclick.js"></script>
+    <script src="./style/scroll.js"></script>
+
+</body>
+
+</html>

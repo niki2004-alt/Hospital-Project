@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collapsible Content via Navbar Brand</title>
+
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,0,0">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./style/index_final.css">
+    <!-- Include Flatpickr CSS and JS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+
+</head>
+
+<body>
+
+    <div class="warp">
+        <header>
+            <div class="container-fluid header fixed-top  bg-white w-100 m-0">
+                <div class="d-flex  justify-content-between h align-items-center">
+                    <div class="logo d-flex align-items-center">
+                        <img src="./images/cross.webp" alt="Logo" style="height: 35px; width: 30px; margin-right: 0px;">
+                        <h1 class="m-0" id="logo1">Healthy Life</h1>
+                    </div>
+
+                    <div class="header-info d-flex">
+                        <div class="info-item d-flex align-items-center me-3">
+                            <i class="fa fa-phone me-2 animated-icon" style="font-size:25px"></i>
+                            <p><b>EMERGENCY</b><br>09-755 512 445</p>
+                        </div>
+                        <div class="info-item d-flex align-items-center me-3">
+                            <i class="fa fa-clock me-2 animated-icon" style="font-size:25px"></i>
+                            <p><b>WORK HOUR</b><br>24 HOURS</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <nav class="navbar fixed-top  navbar-expand-lg" id="nav">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon "></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-2 ">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+
+                        <!-- About with Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                About
+                            </a>
+                            <ul class="dropdown-menu m-0 color-none" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item d-lg-block" href="./pages/NewsNEvents.html">New & Event</a>
+                                </li>
+                                <li><a class="dropdown-item" href="#">Health Practial</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/service.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/contact1.html">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/FAQ.html">FAQ</a>
+                        </li>
+
+                    </ul>
+                    <!-- Search Form -->
+<form class="d-flex" role="search">
+    <input class="form-control me-2" id="search-bar" type="search" placeholder="Search services" aria-label="Search">
+    <button class="btn btn-outline-success" id="search" type="button">Search</button>
+                        <i class="fa fa-phone ms-3 phone-icon" style="font-size:28px"></i>
+                        <i class="fa fa-envelope ms-3 email-icon" style="font-size:28px"></i>
+                    </form>
+   
+<script>
+    // Service names stored in an array with their corresponding URLs
+    const services = [
+        { name: "Cardiologists", url: "./pages/service.html" },
+        { name: "General Physicians", url: "./pages/service.html" },
+        { name: "Pediatrics", url: "./pages/service.html" },
+        // Add more services with URLs as objects here
+    ];
+
+    // Function to search and redirect to the relevant page
+    document.getElementById('search').addEventListener('click', function(event) {
+        event.preventDefault(); // Prevent form submission
+        const query = document.getElementById('search-bar').value.toLowerCase();
+
+        // Find the service that matches the search query
+        const matchedService = services.find(service =>
+            service.name.toLowerCase() === query // Exact match
+        );
+
+        // If a match is found, redirect to the corresponding page
+        if (matchedService) {
+            window.location.href = matchedService.url;
+        } else {
+            alert('No service found. Please check your search term.'); // Optional: show an alert
+        }
+    });
+</script>
+                        
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <main>
+
+        <div class="combined-sections  container-fluid">
+            <!-- First Section (Main Content) -->
+            <section class="main-content">
+                <div class="row align-items-center h-100">
+                    <div class="col-lg-6 left-content position-relative">
+                        <div class="caring-text text-start position-absolute">
+                            <!-- Use text-start for left alignment -->
+                            <span class="indent1">Caring</span><br>
+                            <span class="indent2">For</span><br>
+                            <span class="indent3">Life</span><br>
+                            <p>Where people's health comes first</p>
+                        </div>
+                        <div class="d-flex align-items-center mt-3">
+                            <!-- Flex container for button and icon -->
+                            <button class="appointment-btn btn"
+                                onclick="window.location.href='./pages/appointment1.html'">Appointment</button>
+                            <i class="fa-solid fa-calendar calendar-icon ms-2" id="calendarIcon"></i>
+                        </div>
+
+                    </div>
+                    <div class="col-lg-6 right-content">
+                        <img src="./images/Magwayhsptl_mnmr_01.jpg" alt="Doctor Image" class="img-fluid">
+                    </div>
+                </div>
+            </section>
+            <div id="calendarPopup">
+                <div id="calendar"></div>
+            </div>
+
+            <!-- Flatpickr JS -->
+            <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+            <!-- JavaScript -->
+            <script src="./style/calender.js">
+
+            </script>
+
+            <div class="aa">
+                <!-- Second Section (Hospital Info) -->
+                <section class="second-content">
+                    <div class="background-content">
+                        <img src="./images/blur-hospital-background-free-photo.jpg" alt="Background"
+                            class="secondbackground">
+                        <div class="hospital-info">
+                            <h2>WELCOME TO OUR HOSPITAL</h2>
+                            <p class="info">
+                                "ကြင်နာမှုအပြည့်နဲ့ကောင်းမွန်သောဝန်ဆောင်မှုများနဲ့အဆင့်မြင့်ကုသမှုများဖြင့်သင့်ကျန်းမာရေးနဲ့ကောင်းမွန်စွာနေထိုင်နိုင်ရေးအတွက်ပံ့ပိုးပေးမည့်နေရာတစ်ခု။"
+                            </p>
+                        </div>
+                        <img src="./images/hospital_building2.jpg" alt="Building" class="building">
+                    </div>
+                </section>
+            </div>
+            
+        </div>
+
+
+
+
+        <div class="service-container">
+            <h1 class="text-center mb-4"> Our Service</h1>
+            <p class="service-text text-center mb-5" style="font-size: 20px;">
+                ကျွနိုပ်တိုရဲ့ဆေးရုံမှအမျိုးမျိုးသောဆေးဖက်ဆိုင်ရာဝန်ဆောင်မှုများကိုအကောင်းမွန်ဆုံးသောအရည်အသွေးများနဲ့ဆောင်ရွက်ပေးလျက်ရှိပြီးဆက်လက်တိုးတက်မြင့်မားသောဆေးပညာများကိုအသုံးချနိုင်ရန်လဲအမြဲကြိုးစားလျက်ရှိပါသည်။
+            </p>
+
+            <div class="slider-wrapper">
+                <button id="prev-slide" class="slide-button material-symbols-rounded">chevron_left</button>
+                <div class="image-list">
+                    <a href="./pages/HealthPractial2.html" class="image-link">
+                        <img src="./images/service2.webp" alt="service2" class="image-item">
+                        <span class="caption">Service 2 Description</span>
+                        <span class="learn-more">Learn more - double-click this image</span>
+                        <!-- Added learn more message -->
+
+                    </a>
+                    <a href="./pages/HealthPractial2.html" class="image-link">
+                        <img src="./images/service.jpg" alt="service2" class="image-item">
+                        <span class="caption">Service 2 Description</span>
+                        <span class="learn-more">Learn more - double-click this image</span>
+                        <!-- Added learn more message -->
+                    </a>
+                    <a href="./pages/HealthPractial2.html" class="image-link">
+                        <img src="./images/service.png" alt="service" class="image-item">
+                        <span class="caption">Service Description</span>
+                        <span class="learn-more">Learn more - double-click this image</span>
+                    </a>   <a href="./pages/HealthPractial2.html" class="image-link">
+                        <img src="./images/package-service-img.jpg" alt="service" class="image-item">
+                        <span class="caption">Service Description</span>
+                        <span class="learn-more">Learn more - double-click this image</span>
+                    </a>
+                    <a href="./pages/HealthPractial2.html" class="image-link">
+                        <img src="./images/asian-doctor-controls-oculist-display-600nw-1785277568.webp" alt="service2"
+                            class="image-item">
+                        <span class="caption">Service 2 Description</span>
+                        <span class="learn-more">Learn more - double-click this image</span>
+                        <!-- Added learn more message -->
+                    </a>
+                    <a href="./pages/HealthPractial2.html" class="image-link">
+                        <img src="./images/service.png" alt="service" class="image-item">
+                        <span class="caption">Service Description</span>
+                        <span class="learn-more">Learn more - double-click this image</span>
+                    </a>
+                    <a href="./pages/HealthPractial2.html" class="image-link">
+                        <img src="./images/service3.jpg" alt="service3" class="image-item">
+                        <span class="caption">Service 3 Description</span>
+                        <span class="learn-more">Learn more - double-click this image</span>
+                    </a>
+                    <a href="./pages/HealthPractial2.html" class="image-link">
+                        <img src="./images/service2.webp" alt="service2.webp" class="image-item">
+                        <span class="caption">Service 2 Again</span>
+                        <span class="learn-more">Learn more - double-click this image</span>
+                    </a>
+
+                </div>
+                <button id="next-slide" class="slide-button material-symbols-rounded">chevron_right</button>
+            </div>
+            <div class="slider-scrollbar">
+                <div class="scrollbar-track">
+                    <button type="button" class="scrollbar-thumb active" data-slide="0" aria-current="true"
+                        aria-label="Slide 1"></button>
+                    <button type="button" class="scrollbar-thumb" data-slide="1" aria-label="Slide 2"></button>
+                    <button type="button" class="scrollbar-thumb" data-slide="2" aria-label="Slide 3"></button>
+                    <button type="button" class="scrollbar-thumb" data-slide="3" aria-label="Slide 4"></button>
+                    <button type="button" class="scrollbar-thumb" data-slide="4" aria-label="Slide 5"></button>
+                    <button type="button" class="scrollbar-thumb" data-slide="5" aria-label="Slide 6"></button>
+                    <button type="button" class="scrollbar-thumb" data-slide="6" aria-label="Slide 7"></button>
+                    <button type="button" class="scrollbar-thumb" data-slide="7" aria-label="Slide 8"></button>
+                    <button type="button" class="scrollbar-thumb" data-slide="8" aria-label="Slide 9"></button>
+
+
+                </div>
+            </div>
+        </div>
+
+        <!-- end of doctors section -->
+
+        <div class="news-section">
+            <div class="news-header">
+                <p class="newf">Better information, Better health</p>
+                <p class="newO">News</p>
+            </div>
+            <div class="news-container">
+                
+                <article class="news-card" >
+                    <img src="./images/new1.jpg" alt="News Image">
+                    <div class="hover-message">Learn more - double click this image</div>
+                    <div class="news-content">
+                        <p>Monday 05, September 2021 | By Author</p>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <img src="./images/Low_MitsubishiNewHospital.jpg" alt="News Image">
+                    <div class="hover-message">Learn more - double click this image</div>
+                    <div class="news-content">
+                        <p>Monday 05, September 2021 | By Author</p>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <img src="./images/event.jpg" alt="News Image">
+                    <div class="hover-message">Learn more - double click this image</div>
+                    <div class="news-content">
+                        <p>Monday 05, September 2021 | By Author</p>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <img src="./images/service_3.jpg" alt="News Image">
+                    <div class="hover-message">Learn more - double click this image</div>
+                    <div class="news-content">
+                        <p>Monday 05, September 2021 | By Author</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <!-- package services section -->
+        <section id="package-service" class="package-service py text-center">
+            <div class="container">
+                <div class="package-service-head text-black">
+                    <h2>Package Service</h2>
+                    <p class="text text-lg">Best service package for you</p>
+                </div>
+                <div class="package-service-inner grid">
+                    <div class="package-service-item bg-white">
+                        <div class="icon flex">
+                            <i class="fas fa-phone fa-2x"></i>
+                        </div>
+                        <h3>Emergency Case</h3>
+                        <p class="text text-sm" style="font-size: 1.6rem;">
+                            အကယ်၍သင်သာအရေးပေါ်ကျန်းမာရေးအခြေအနေတစ်ခုခုနဲ့ကြုံတွေ့နေရတယ်ဆိုရင်ကျွနိုပ်တိုကိုချက်ခြင်းပဲဆက်သွယ်လိုက်ပါ။ထိုအခြေနေများအတွက်ကျွနိုပ်တိုရဲ့အရေးပေါ်ဖုန်းလိုင်းကိုအချိန်မရွေးဆက်သွယ်ပြောကြားနိုင်ပါသည်။သင့်၏ကျန်းမာရေးသည်ကျွနိုပ်တို၏ဦးစားပေးဖြစ်၏။
+                        </p>
+
+
+                    </div>
+
+                    <div class="package-service-item bg-white">
+                        <div class="icon flex">
+                            <i class="fas fa-calendar-alt fa-2x" ></i>
+                        </div>
+                        <h3>Serious Case</h3>
+                        <p class="text text-sm"style="font-size: 1.6rem;">
+                            ပြင်းထန်းပြီးရှုပ်ထွေးအန္တရာယ်များသောအခြေအနေအမျိုးမျိုးအတွက်ကျွနိုပ်တိုရဲ့ဆေးရုံမှကြိုတင်ပြင်ဆင်ထားပြီးသားကောင်းမွန်ခေတ်မှီတဲ့ဆေးဖက်ဆိုင်ရာစက်ကိရိယာများနှင့်ကုသပေးဖိုအသင့်ရှိပါကြောင်း။ကျွနိုပ်တိုသည်ပြင်းထန်သောအခြေနေများအတွက်အဆင့်မြင့်ဆုံးသောဝန်ဆောင်မှုများကိုပေးစွမ်းလျက်ရှိပါကြောင်း။
+                        </p>
+                    </div>
+
+                    <div class="package-service-item bg-white">
+                        <div class="icon flex">
+                            <i class="fas fa-comments fa-2x"></i>
+                        </div>
+                        <h3>Regular Case</h3>
+                        <p class="text text-sm" style="font-size: 1.6rem;">
+                            ပုံမှန်ဆေးစစ်ခြင်းများ၊အသေးစားကျန်းမာရေးပြဿနာများနှင့်ကြိုတင်ကာကွယ်ခြင်းဆိုင်ရာကျန်းမာရေးပြင်ဆင်မှုများအတွက်ကျွနိုပ်တို့ဆေးရုံကအမြဲတမ်းဝန်ဆောင်ဖို့ရှိနေပါ​သည်။
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end of package services section -->
+
+        <!-- contact section -->
+        <section id="contact" class="contact py">
+            <div class="container grid">
+                <div class="contact-left">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15277.629479075264!2d96.14424743157556!3d16.806134985116298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1ed3dbd488633%3A0x1e0ee7ac1788094c!2sYUZANA%20TOWER!5e0!3m2!1sen!2smm!4v1721320210397!5m2!1sen!2smm"
+                        width="500" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="contact-right text-black text-center bg-blue">
+                    <div class="contact-head">
+                        <h3 class="lead">Contact Us</h3>
+                        <p class="text text-md">ကျွနိုပ်တို၏ဝန်ဆောင်မှုများအတွက်သော်လည်းကောင်း
+                            ဆေးရုံပြချိန်ယူရန်အတွက်သော်လည်းကောင်း
+                            စသဖြင့်လုကြီးမင်းသိလိုသောအမျိုးမျိုးသောမေးခွန်းများကိုဤနေရာမှတစ်ဆင့်ဆက်သွယ်မေးမြန်းနိုင်ပါသည်။
+                        </p>
+                    </div>
+                    <form>
+                        <div class="form-element">
+                            <input type="text" class="form-control style=font-size:10px;" placeholder="Your name">
+                        </div>
+                        <div class="form-element">
+                            <input type="date" class="form-control" placeholder="Your date of birth">
+                        </div>
+
+                        <div class="form-element">
+                            <textarea rows="5" placeholder="Your Message" class="form-control"></textarea>
+                        </div>
+                        <button type="submit" id="btn" class="btn btn-white btn-submit">
+                            <i class="fas fa-arrow-right"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- end of contact section -->
+    </main>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="footer-letter">
+                    <h2>LOGO Hospital Name</h2>
+                    <p>Leading the way in medical excellence with trusted and compassionate care,<br>ensuring the
+                        highest standards of treatment for your well-being.</p>
+                </div>
+            </div>
+
+            <div class="footer-center">
+                <h2>IMPORTANT LINKS</h2>
+                <ul>
+                    <li><a href="#">APPOINTMENT</a></li>
+                    <li><a href="#">SERVICE</a></li>
+                    <li><a href="#">ABOUT US</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-right">
+                <h2>Contact Us</h2>
+                <p>Call: 09235888200</p>
+                <p>E-mail: <a href="mailto:EPDAcademy@gmail.com">EPDAcademy@gmail.com</a></p>
+                <p>Address: Bahan, Yuzana Tower</p>
+                <div class="map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15277.629479075264!2d96.14424743157556!3d16.806134985116298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1ed3dbd488633%3A0x1e0ee7ac1788094c!2sYUZANA%20TOWER!5e0!3m2!1sen!2smm!4v1721320210397!5m2!1sen!2smm"
+                        width="230" height="150" style="border:1px; margin-right: 300px; color: whitesmoke;"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+            </div>
+        </div>
+        <hr>
+        <div class="footer-icons">
+            <p class="copyright">&copy;2024 All Rights Reserved To Hospital Name</p>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-facebook-messenger"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+    </footer>
+    <!-- Add Bootstrap CSS and JS -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./style/service.js"></script>
+    <script src="./style/serviceonclick.js"></script>
+    <script src="./style/scroll.js"></script>
+
+</body>
+
+</html>

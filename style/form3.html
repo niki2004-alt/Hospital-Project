@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    
+    <title>Contact Us</title>
+    <style>
+        body {
+           
+            font-family: 'Arial', sans-serif; /* Clean, modern font */
+        }
+
+        .form-container {
+            height: 500px;
+            max-width: 800px; /* Set maximum width for the form */
+            padding: 40px; /* Add padding around the form */
+            background-color:skyblue; /* White background for the form */
+            border-radius: 12px; /* Rounded corners */
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+            margin: 20px; /* Margin for spacing */
+        }
+
+        h2 {
+            color: #343a40; /* Dark text for the heading */
+            text-align: center; /* Centered heading */
+            margin-bottom: 10px; /* Space below heading */
+            font-weight: 600; /* Bold heading */
+        }
+
+        .form-group label {
+            font-weight: 600; /* Bold labels */
+        }
+
+        .form-control {
+            border-radius: 10px; /* Rounded input fields */
+            background-color: rgb(207, 235, 247);
+            transition: border-color 0.3s ease; /* Smooth transition */
+        }
+
+        .form-control:focus {
+            border-color: #007bff; /* Blue border color on focus */
+            box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Blue glow on focus */
+        }
+
+        .btn-primary {
+            width: 100%; /* Full width button */
+            background-color: #007bff; /* Primary button color */
+            border-radius: 10px; /* Rounded button */
+            transition: background-color 0.3s ease; /* Smooth transition */
+        }
+
+        .btn-primary:hover {
+            background-color: #0056b3; /* Darker blue on hover */
+        }
+
+        .form-text {
+            font-size: 0.85rem; /* Smaller font for hints */
+            color: #6c757d; /* Light gray text */
+        }
+
+        .letter {
+            max-width: 400px; /* Set max width for the letter */
+        }
+
+        .styled-text {
+            position: relative;
+            font-size: 2rem; /* Default font size */
+            font-weight: bold;
+            text-align: center;
+            line-height: 1.2;
+            margin: 20px 0; /* Margin for spacing */
+        }
+
+        .styled-text span.highlight {
+            background-color: #f8d7da; /* Light pink background */
+            padding: 0 10px;
+            border-radius: 5px;
+        }
+
+        /* Small graphic elements (colored lines and triangles) */
+        .styled-text::before {
+            content: '';
+            position: absolute;
+            top: -10%;
+            left: 15%;
+            width: 10px;
+            height: 10px;
+            background: transparent;
+            border-top: 2px solid red;
+            border-left: 2px solid green;
+        }
+
+        .styled-text::after {
+            content: '';
+            position: absolute;
+            top: 10%;
+            left: 25%;
+            width: 15px;
+            height: 15px;
+            background: transparent;
+            border-right: 2px solid blue;
+            border-bottom: 2px solid blue;
+        }
+
+        .styled-text .triangle {
+            position: absolute;
+            top: 20%;
+            right: 15%;
+            width: 0;
+            height: 0;
+            border-left: 10px solid transparent;
+            border-right: 10px solid transparent;
+            border-top: 10px solid pink; /* Triangle color */
+        }
+
+        /* Animation styles */
+        .ambulance-icon {
+            display: block;
+            margin-top: 30px;
+            margin: 20px auto; /* Center the icon */
+            width: 100px; /* Size of the icon */
+            animation: moveAmbulance 3s linear infinite; /* Animation */
+        }
+
+        @keyframes moveAmbulance {
+            0% { transform: translateX(-100%); } /* Start off-screen left */
+            50% { transform: translateX(100%); } /* Move to the right */
+            100% { transform: translateX(-100%); } /* Move back off-screen left */
+        }
+
+        /* Responsive styles for screens 1024px and below */
+        @media (max-width: 1024px) {
+            .styled-text {
+                font-size: 1.8rem; /* Smaller font size for screens below 1024px */
+            }
+
+            .styled-text::before {
+                top: -5%; /* Adjust top position for smaller screens */
+                left: 12%; /* Adjust left position for smaller screens */
+            }
+
+            .styled-text::after {
+                top: 5%; /* Adjust top position for smaller screens */
+                left: 20%; /* Adjust left position for smaller screens */
+            }
+
+            .styled-text .triangle {
+                top: 15%; /* Adjust top position for smaller screens */
+                right: 10%; /* Adjust right position for smaller screens */
+            }
+        }
+
+        /* Responsive styles for screens 800px and below */
+        @media (max-width: 800px) {
+            .styled-text {
+                font-size: 1.5rem; /* Smaller font size for screens below 800px */
+            }
+
+            .styled-text::before {
+                top: -5%; /* Adjust top position for smaller screens */
+                left: 10%; /* Adjust left position for smaller screens */
+            }
+
+            .styled-text::after {
+                top: 5%; /* Adjust top position for smaller screens */
+                left: 15%; /* Adjust left position for smaller screens */
+            }
+
+            .styled-text .triangle {
+                top: 15%; /* Adjust top position for smaller screens */
+                right: 10%; /* Adjust right position for smaller screens */
+            }
+
+            /* Form Responsiveness */
+            .form-container {
+                padding: 20px; /* Reduced padding for smaller screens */
+            }
+
+            .btn-primary {
+                width: 100%; /* Full width for buttons on small screens */
+            }
+        }
+
+        /* Additional styles for the form */
+        .form-group {
+            margin-bottom: 1rem; /* Adjust margin for form groups */
+        }
+
+        .form-control {
+            border-radius: 8px; /* Rounded input fields */
+        }
+
+        /* Responsive styles for form inputs */
+        @media (max-width: 1024px) {
+            .form-control {
+                font-size: 0.9rem; /* Smaller font size for inputs */
+            }
+        }
+
+        @media (max-width: 800px) {
+            .form-control {
+                font-size: 0.8rem; /* Even smaller font size for inputs */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="styled-text">
+                    Protect Your<br>
+                    Health And Take <br>
+                    <span class="highlight">Care Your Health</span>
+                    
+                    <div class="triangle"></div>
+                </div>
+                <video class="ambulance-icon" autoplay loop muted style="width: 40%; max-width: 600px;">
+                    <source src="../images/Male doctor in emergency ambulance (1).mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                
+                
+            </div>
+            <div class="col-md-6">
+                <div class="form-container">
+                    <h2>Ask Me</h2>
+                    <form>
+                        <div class="row mb-3">
+                            <div class="col">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" class="form-control" id="name" name="name" placeholder="Enter your name" required>
+                            </div>
+                            <div class="col">
+                                <label for="location" class="form-label">Location</label>
+                                <input type="text" class="form-control" id="location" name="location" placeholder="Enter your location" required>
+                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div class="col">
+                                <label for="phone" class="form-label">Phone</label>
+                                <input type="tel" class="form-control" id="phone" name="phone" placeholder="Enter your phone number" required>
+                            </div>
+                            <div class="col">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" class="form-control" id="subject" name="subject" placeholder="Subject of your message" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" name="message" placeholder="Type your message here..." rows="5" required></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <button type="submit" class="btn btn-primary">Submit</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script src="../js/popper.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+</body>
+</html>

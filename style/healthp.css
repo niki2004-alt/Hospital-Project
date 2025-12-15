@@ -1,0 +1,676 @@
+.logo {
+    font-style: italic;
+}
+
+#nav {
+    margin-top: 90px !important;
+    margin-bottom: 20px;
+}
+
+.main-content {
+    margin-top: 105px;
+}
+
+#logo1 {
+    font-size: 29px;
+    font-weight: bold;
+}
+
+.combined-sections {
+    margin: 20px 0px;
+    height: auto !important;
+    padding-right: calc(var(--bs-gutter-x) * 0) !important;
+    padding-left: calc(var(--bs-gutter-x) * 0) !important;
+}
+
+.dropdown-menu {
+    --bs-dropdown-link-hover-bg: none !important;
+}
+
+.dropdown-menu:hover {
+    --bs-dropdown-link-hover-bg: none !important;
+}
+
+/* some resets */
+* {
+    padding: 0;
+    margin: 0;
+
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    font-size: 1.6rem;
+    line-height: 1.6;
+    overflow-x: hidden ;
+    font-family: var(--poppins-font);
+}
+
+imgss {
+    width: 2000px;
+    height: 500px;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--dark-color);
+}
+
+body {
+    background-color: var(--primary-bg);
+}
+
+
+
+.container-fluid .h {
+    height: 100px;
+}
+
+.header-info .info-item {
+    font-size: 15px;
+}
+
+.logo img {
+
+    margin-bottom: 30px;
+}
+
+nav {
+    background-color: #a7e0f2;
+}
+
+nav .nav-link {
+    color: black !important;
+    font-size: 20px;
+    font-weight: 700;
+}
+nav .nav-link:hover {
+     color: rgb(62, 159, 238) !important;
+
+}
+nav .dropdown-item {
+    color: black !important;
+    font-size: 16px;
+}
+
+nav .dropdown-menu {
+    background-color: #a7e0f2;
+    width: auto;
+    /* Set width to auto to fit content */
+    max-width: 200px;
+    /* Optional: limit max width */
+    left: 50%;
+    /* Center the dropdown menu */
+    transform: translateX(-50%);
+    /* Adjust position to center */
+}
+
+/* Center text in dropdown items */
+.dropdown-menu .dropdown-item {
+    display: flex;
+    /* Use flexbox for centering */
+    justify-content: center;
+    /* Center the text horizontally */
+    align-items: center;
+    /* Center the text vertically */
+    color: black !important;
+    /* Ensure text color is black */
+    padding: 10px 10px;
+    /* Add padding for better spacing */
+}
+
+nav ul li {
+    margin: 5px 30px;
+    margin-left: 40px;
+    /* Remove left margin */
+}
+
+
+nav .dropdown-menu {
+    background-color: #a7e0f2;
+    width: auto;
+    /* Set width to auto to fit content */
+    max-width: 200px;
+    /* Optional: limit max width */
+    left: 60%;
+    /* Center the dropdown menu */
+    transform: translateX(-10%);
+    /* Adjust position to center */
+}
+
+.dropdown-menu .dropdown-item {
+    display: flex;
+    justify-content: flex-start;
+    margin-left: -50px;
+    color: black !important;
+    padding: 10px 50px;
+}
+
+/* Remove blue focus color */
+.navbar .dropdown-menu .dropdown-item:focus {
+    background-color: transparent;
+    color: inherit;
+
+}
+
+
+nav ul li a {
+    color: black;
+    /* Normal text color */
+    text-decoration: none;
+    /* Remove underline from links */
+    font-size: 18px;
+    /* Set font size */
+}
+
+/* Hover effect for navigation links */
+nav ul li a:hover {
+    text-decoration: underline;
+    /* Optional: Underline on hover */
+}
+
+.header-info .header-info {
+    margin-right: 20px;
+}
+
+#search-bar {
+    width: 200px;
+}
+
+#search {
+    background-color: white;
+
+}
+
+#search:hover {
+
+    color: #000 !important;
+}
+
+/* Basic styling for icons */
+.search-icon,
+.phone-icon,
+.email-icon {
+    transition: all 0.3s ease-in-out;
+    color: #000;
+    /* Default icon color */
+}
+
+
+/* Hover effect for the search icon */
+.search-icon:hover {
+    color: #007bff;
+    /* Change color on hover */
+    transform: scale(1.2);
+    /* Slightly increase size */
+}
+
+/* Hover effect for the phone icon */
+.phone-icon:hover {
+    color: #28a745;
+    /* Change color to green */
+    transform: scale(1.2);
+    /* Slightly increase size */
+}
+
+/* Hover effect for the email icon */
+.email-icon:hover {
+    color: #dc3545;
+    /* Change color to red */
+    transform: scale(1.2);
+    /* Slightly increase size */
+}
+
+/* Hover effect for the calendar icon */
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.navbar .navbar-toggler {
+    padding: 0.5rem 1rem;
+    /* Increase padding for a larger button */
+    border: none;
+    /* Remove border for a cleaner look */
+    font-size: 1.2rem;
+    /* Increase font size for better visibility */
+}
+
+.navbar .navbar-toggler-icon {
+    width: 30px;
+    /* Increase the width of the icon */
+    height: 30px;
+    /* Increase the height of the icon */
+    background-size: 30px 30px;
+    /* Adjust the background size */
+}
+
+/* Optional: Add hover effect for better interaction */
+.navbar .navbar-toggler:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+    /* Slight background color on hover */
+    border-radius: 5px;
+    /* Rounded corners */
+}
+
+/* Responsive styling for screens up to 1149px */
+@media (max-width: 1149px) {
+
+    /* Adjust navbar width */
+    #nav .navbar-collapse {
+        min-width: 85%;
+    }
+
+    /* Navbar items alignment */
+    nav ul li {
+        margin: 5px 0;
+    }
+
+    nav ul li a {
+        color: black;
+        /* Default text color */
+        font-size: 16px;
+        text-align: left;
+    }
+
+    /* Dropdown menu adjustments */
+    nav .dropdown-menu {
+        max-width: 100%;
+        left: 10%;
+        transform: translateX(0);
+    }
+
+    .dropdown-menu .dropdown-item {
+        justify-content: flex-start;
+        margin-left: 0;
+        padding: 8px 16px;
+    }
+
+    /* Adjust search bar */
+    #search-bar {
+        width: 80%;
+        font-size: 0.9rem;
+    }
+
+    #search {
+        padding: 0.3rem 0.5rem;
+    }
+
+    .phone-icon,
+    .email-icon {
+        font-size: 20px;
+    }
+
+    /* Responsive margin for icons */
+    .search-icon,
+    .phone-icon,
+    .email-icon {
+        margin-right: 10px;
+    }
+}
+.post-photo img {
+height: 200px !important; /* Adjust to your preferred height */
+width: 100%; /* Ensures it scales proportionally */
+object-fit: cover; /* Keeps the image proportionate while filling the space */
+}
+.articlepost {
+max-height: 300px !important; /* Adjust based on preference */
+overflow: hidden; /* Ensures no content spills over */
+}
+
+
+
+/* Remove blue focus color */
+.navbar .dropdown-menu .dropdown-item:focus {
+    background-color: transparent;
+    color: inherit;
+}
+
+/* Hover effects for navigation links */
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+#search {
+    background-color: white;
+}
+
+#search:hover {
+    color: #000 !important;
+}
+
+/* Icon styling and hover effects */
+.search-icon,
+.phone-icon,
+.email-icon {
+    transition: all 0.3s ease-in-out;
+    color: #000;
+}
+
+.search-icon:hover {
+    color: #007bff;
+    transform: scale(1.2);
+}
+
+.phone-icon:hover {
+    color: #28a745;
+    transform: scale(1.2);
+}
+
+.email-icon:hover {
+    color: #dc3545;
+    transform: scale(1.2);
+}
+
+main {
+    width: auto;
+    height: 180px;
+    background-color: white;
+}
+
+.title {
+    margin-top: 10px;
+    margin-bottom: 40px;
+    font-weight: bolder !important;
+    text-align: center;
+    font-size: 30px;
+    line-height: 40px;
+    text-transform: uppercase;
+}
+
+ a p{
+    color:#4db3a2 !important;
+    font-size: 20px !important;
+    text-decoration: none ;
+}
+
+.mm-font {
+    font-weight:bold !important;
+    padding: 7px;
+    line-height: 25px;
+    word-break: break-all;
+    margin: 0 0 10px;
+}
+
+.col-sm-4 {
+    position: relative;
+    min-height: 1px;
+    padding-right: 15px;
+    padding-left: 15px;
+    width: 33.33333333%;
+    float: left;
+}
+
+.thumbnail {
+    padding: 0px;
+    margin-bottom: 10px;
+    background-color: transparent;
+    border: 0px solid #ddd;
+    border-radius: 4px;
+}
+
+.row {
+    margin-right: -15px;
+    margin-left: -15px;
+    margin-left: calc(-0.7 * var(--bs-gutter-x)) !important;
+}
+.thumbnail a>img,
+.thumbnail>img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.articlepost {
+    margin-bottom: 20px;
+    min-height: 200px;
+    border-bottom: 1px dotted #c6c3c3;
+}
+
+.margintop20 {
+    margin-top: 20px;
+}
+
+aside h3{
+    font-size: 25px !important;
+}
+/* General Footer Styles */
+footer {
+    margin-top: 40px;
+    font-size: 10px;
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+    flex: 1;
+    margin: 10px;
+}
+
+.footer-left h2,
+.footer-center h2,
+.footer-right h2 {
+    font-size: 2.1rem;
+}
+
+.footer-left p,
+.footer-right p {
+    font-size: 1.8rem;
+}
+
+.footer-center ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-center ul li {
+    margin-bottom: 10px;
+}
+
+.footer-center ul li a {
+    color: #fff;
+    font-size: 1.6rem;
+    text-decoration: none;
+}
+
+.footer-center ul li a:hover {
+    text-decoration: underline;
+}
+
+.map iframe {
+    width: 100%;
+    height: auto;
+    border: none;
+}
+
+
+.footer-icons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-icons .copyright {
+
+    font-size: 1.5rem;
+}
+
+.footer-icons a {
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+.footer-icons .fa-telegram:hover {
+    color: rgb(74, 149, 240);
+}
+
+.footer-icons .fa-facebook-messenger:hover {
+    color: rgb(14, 53, 245);
+}
+
+
+
+/* Additional styles for the form */
+.form-group {
+    margin-bottom: 1rem;
+    /* Adjust margin for form groups */
+}
+
+.form-control {
+    border-radius: 8px;
+    /* Rounded input fields */
+}
+
+
+
+/* Responsive adjustments */
+
+@media (max-width: 1149px) {
+
+    nav ul li {
+        margin: 5px 20px;
+        margin-left: 10px;
+        /* Remove left margin */
+
+    }
+
+    nav .dropdown-menu {
+        background-color: #a7e0f2;
+        width: auto;
+        /* Set width to auto to fit content */
+        max-width: 150px;
+        /* Optional: limit max width */
+        left: 70%;
+        /* Center the dropdown menu */
+        transform: translateX(-10%);
+        /* Adjust position to center */
+    }
+
+    #search-bar {
+        width: 80%;
+    }
+
+    footer {
+
+        margin-top: 0px;
+        width: auto;
+    }
+
+
+}
+
+@media (max-width: 1024px) {
+
+    #emergency {
+        height: 170px;
+    }
+
+    #emergency p {
+        margin-top: 10px;
+        line-height: 1.3em;
+        font-size: 14.9px;
+        font: bold;
+    }
+
+    footer {
+        margin-top: 80px;
+    }
+
+    .form-control {
+        font-size: 0.9rem;
+        /* Smaller font size for inputs */
+    }
+
+}
+
+@media (max-width: 800px) {
+
+    footer {
+        margin-top: 250px;
+        width: auto;
+    }
+}
+
+@media (max-width: 768px) {
+
+    footer {
+        width: auto;
+        margin-top: 1100px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-left,
+    .footer-center,
+    .footer-right {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .map iframe {
+        width: 100%;
+        height: 200px;
+    }
+
+    .footer-icons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+
+@media (max-width: 486px) {
+
+    footer {
+        width: auto;
+
+
+    }
+}
+
+/* Media Queries */
+@media(min-width: 450px) {
+    .logo img {
+        size: 10px;
+    }
+}

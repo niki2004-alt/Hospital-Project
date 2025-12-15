@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Application Form</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <style>
+        .form-label {
+            font-weight: bold;
+        }
+        .form-section {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .form-control:disabled {
+            background-color: #e9ecef;
+        }
+        .form-control, .input-group-text {
+            height: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-section">
+    <form>
+        <div class="mb-3">
+            <label for="registerNo" class="form-label">Register No.<span class="text-danger">*</span></label>
+            <input type="text" id="registerNo" class="form-control"  disabled>
+        </div>
+        <div class="row">
+        <div class="mb-3 col">
+            <label for="name" class="form-label">Name (English)<span class="text-danger">*</span></label>
+            <input type="text" id="name" class="form-control" required>
+        </div>
+
+        <div class="mb-3 col">
+            <label for="fatherName" class="form-label">Father's Name (English)</label>
+            <input type="text" id="fatherName" class="form-control">
+        </div>
+    </div>
+    <div class="row">
+        <div class="mb-3 col">
+            <label for="dob" class="form-label">Date of Birth<span class="text-danger">*</span></label>
+            <input type="date" id="dob" class="form-control" required>
+        </div>
+
+        <div class="mb-3 col">
+            <label for="nrcNo" class="form-label">NRC Card No. (English)<span class="text-danger">*</span></label>
+            <div class="input-group">
+                <div id="enselectcol">
+                    <select style="font-family:Pyidaungsu;  height:35px;border-radius: 0.25rem; width: 12%;" name="x_nrc1en" id="nrceng1" 
+                    onchange="function changeNRCState(){
+                        var selectBox = document.getElementById('nrceng1');                     
+                        var selectedValue = selectBox.options[selectBox.selectedIndex].value;                     
+                        var selectedId = 'state'+ selectedValue.toString(selectedValue);                    
+                        var tspselect = document.getElementById(selectedId);                     
+                        var enchild = document.getElementById('enselectcol').children;                     
+                        for (var i=1;i < 15; i++){                     
+                        enchild[i].style.display='none';                    
+                        enchild[i].name='';                     
+                        enchild[i].id = 'state'+i;                     
+                        }                      
+                        tspselect.style.height = '30px';                     
+                        tspselect.style.width = '30%';                     
+                        tspselect.style.display = 'inline-flex';                     
+                        tspselect.name = 'x_nrc2en';                     
+                        tspselect.id = 'nrceng2';                     
+                        }changeNRCState();">
+                        <option id="name" value="1">1</option>
+                        <option id="name" value="2">2</option>
+                        <option id="name" value="3">3</option>
+                        <option id="name" value="4">4</option>
+                        <option id="name" value="5">5</option>
+                        <option id="name" value="6">6</option>
+                        <option id="name" value="7">7</option>
+                        <option id="name" value="8">8</option>
+                        <option id="name" value="9">9</option>
+                        <option id="name" value="10">10</option>
+                        <option id="name" value="11">11</option>
+                        <option id="name" value="12">12</option>
+                        <option id="name" value="13">13</option>
+                        <option id="name" value="14">14</option>
+                        </select>
+                      <select name="x_nrc2en" onchange=" changeNRCState();" id="nrceng2" style="display:inline-flex;font-family:Pyidaungsu;width:31%;border-radius:0.25rem;height:35px;">
+                        <option value="AHGAYA">AHGAYA</option>
+                        <option value="DAPHAYA">DAPHAYA</option>
+                        <option value="KHABADA">KHABADA</option>
+                        <option value="KHALAPHA">KHALAPHA</option>
+                        <option value="KHAPHANA">KHAPHANA</option>
+                        <option value="LAGANA">LAGANA</option>
+                        <option value="MAKANA">MAKANA</option>
+                        <option value="MAKHABA">MAKHABA</option>
+                        <option value="MALANA">MALANA</option>
+                        <option value="MAMANA">MAMANA</option>
+                        <option value="PANADA">PANADA</option>
+                        <option value="PATAAH">PATAAH</option>
+                        <option value="PHAKANA">PHAKANA</option>
+                        <option value="SABANA">SABANA</option>
+                        <option value="SADANA">SADANA</option>
+                        <option value="SAPABA">SAPABA</option>
+                        <option value="TANANA">TANANA</option>
+                        <option value="YABAYA">YABAYA</option>
+                        <option value="YAKANA">YAKANA</option>
+                        <option value="MAKATA">MAKATA</option>
+                        <option value="BAMANA">BAMANA</option>
+                        <option value="MASANA">MASANA</option>
+                        <option value="MANYANA">MANYANA</option>
+                        <option value="KAMANA">KAMANA</option>
+                        <option value="WAMANA">WAMANA</option>
+                        <option value="HSABATA">HSABATA</option>
+                        <option value="HAPANA">HAPANA</option>
+                        <option value="NAMANA">NAMANA</option>
+                        <option value="RAKANA">RAKANA</option>
+                        <option value="KAMATA">KAMATA</option>
+                    </select>
+                    <select onchange="changeNRCState();" id="state2" style="display:none;">
+                        <option value="BALAKHA">BALAKHA</option>
+                        <option value="DAMASA">DAMASA</option>
+                        <option value="PHASANA">PHASANA</option>
+                        <option value="PHAYASA">PHAYASA</option>
+                        <option value="YATHANA">YATHANA</option>
+                        <option value="LAKANA">LAKANA</option>
+                    </select>
+                    <select onchange=" checkNRCVax`lid();" id="state3" style="display:none;">
+                        <option value="BAAHNA">BAAHNA</option>
+                        <option value="BAGALA">BAGALA</option>
+                        <option value="BATHASA">BATHASA</option>
+                        <option value="KADANA">KADANA</option>
+                        <option value="KAKAYA">KAKAYA</option>
+                        <option value="KAMAMA">KAMAMA</option>
+                        <option value="KASAKA">KASAKA</option>
+                        <option value="LABANA">LABANA</option>
+                        <option value="MAWATA">MAWATA</option>
+                        <option value="PAKANA">PAKANA</option>
+                        <option value="PHAAHNA">PHAAHNA</option>
+                        <option value="SAKALA">SAKALA</option>
+                        <option value="THATAKA">THATAKA</option>
+                        <option value="WALAMA">WALAMA</option>
+                        <option value="YAYATHA">YAYATHA</option>
+                        <option value="KAKARA">KAKARA</option>
+                        <option value="HSAMANA">HSAMANA</option>
+                    </select>
+                    <select onchange=" changeNRCState();" id="state4" style="display:none;">
+                        <option value="HAKHANA">HAKHANA</option>
+                        <option value="HTATALA">HTATALA</option>
+                        <option value="KAPALA">KAPALA</option>
+                        <option value="MATAPA">MATAPA</option>
+                        <option value="PALAWA">PALAWA</option>
+                        <option value="PHALANA">PHALANA</option>
+                        <option value="TAZANA">TAZANA</option>
+                        <option value="YAKHADA">YAKHADA</option>
+                        <option value="YAZANA">YAZANA</option>
+                        <option value="TATANA">TATANA</option>
+                        <option value="MATANA">MATANA</option>
+                    </select>
+                    <select onchange=" changeNRCState();" id="state5" style="display:none;">
+                        <option value="AHYATA">AHYATA</option>
+                        <option value="BAMANA">BAMANA</option>
+                        <option value="BATALA">BATALA</option>
+                        <option value="DAHANA">DAHANA</option>
+                        <option value="DAPAYA">DAPAYA</option>
+                        <option value="HAMALA">HAMALA</option>
+                        <option value="HSAMAYA">HSAMAYA</option>
+                        <option value="HTAKHANA">HTAKHANA</option>
+                        <option value="HTAPAKHA">HTAPAKHA</option>
+                        <option value="KABALA">KABALA</option>
+                        <option value="KALAWA">KALAWA</option>
+                        <option value="KAMANA">KAMANA</option>
+                        <option value="KANANA">KANANA</option>
+                        <option value="KHAOUNA">KHAOUNA</option>
+                        <option value="KHAOUTA">KHAOUTA</option>
+                        <option value="KHAPANA">KHAPANA</option>
+                        <option value="KHATANA">KHATANA</option>
+                        <option value="LAHANA">LAHANA</option>
+                        <option value="MAPALA">MAPALA</option>
+                        <option value="NAYANA">NAYANA</option>
+                        <option value="PALABA">PALABA</option>
+                        <option value="HSALAKA">HSALAKA</option>
+                        <option value="TASANA">TASANA</option>
+                        <option value="WALANA">WALANA</option>
+                        <option value="WATHANA">WATHANA</option>
+                        <option value="YAMAPA">YAMAPA</option>
+                        <option value="YAOUNA">YAOUNA</option>
+                        <option value="YATHAKA">YATHAKA</option>
+                        <option value="YABANA">YABANA</option>
+                        <option value="MARANA">MARANA</option>
+                        <option value="KHAUNA">KHAUNA</option>
+                        <option value="KATHANA">KATHANA</option>
+                        <option value="RABANA">RABANA</option>
+                        <option value="SAKANA">SAKANA</option>
+                        <option value="KALAHTA">KALAHTA</option>
+                        <option value="KALATA">KALATA</option>
+                        <option value="PALANA">PALANA</option>
+                        <option value="MAMATA">MAMATA</option>
+                        <option value="MAMANA">MAMANA</option>
+                        <option value="DAPAYA">DAPAYA</option>
+                        <option value="TAMANA">TAMANA</option>
+                        <option value="RAUNA">RAUNA</option>
+                        <option value="MAYANA">MAYANA</option>
+                        <option value="YAMAPA">YAMAPA</option>
+                        <option value="KHAUTA">KHAUTA</option>
+                        <option value="AHTANA">AHTANA</option>
+                        <option value="TAHSANA">TAHSANA</option>
+                        <option value="KALAHTA">KALAHTA</option>
+                        <option value="NGAZANA">NGAZANA</option>
+                        <option value="YAOONA">YAOONA</option>
+                        <option value="PHAPANA">PHAPANA</option>
+                        <option value="MALANA">MALANA</option>
+                        <option value="KHAUTA">KHAUTA</option>
+                        <option value="MARANA">MARANA</option>
+                        <option value="AHRATA">AHRATA</option>
+                        <option value="KALANA">KALANA</option>
+                        <option value="MAKANA">MAKANA</option>
+                    </select>
+                    
+                    <select onchange=" changeNRCState();" id="state6" style="display:none;">
+                        <option value="BAPANA">BAPANA</option>
+                        <option value="HTAWANA">HTAWANA</option>
+                        <option value="KALAAH">KALAAH</option>
+                        <option value="KHAMAKA">KHAMAKA</option>
+                        <option value="KAYAYA">KAYAYA</option>
+                        <option value="MAAHYA">MAAHYA</option>
+                        <option value="PAKAMA">PAKAMA</option>
+                        <option value="TANATHA">TANATHA</option>
+                        <option value="TATHAYA">TATHAYA</option>
+                        <option value="THAYAKHA">THAYAKHA</option>
+                        <option value="YAPHANA">YAPHANA</option>
+                        <option value="LALANA">LALANA</option>
+                        <option value="KASANA">KASANA</option>
+                        <option value="MAMANA">MAMANA</option>
+                        <option value="THARAKHA">THARAKHA</option>
+                        <option value="KATHATA">KATHATA</option>
+                        <option value="KATHANA">KATHANA</option>
+                        <option value="PALANA">PALANA</option>
+                    </select>
+                    
+                    <select onchange=" changeNRCState();" id="state7" style="display:none;">
+                        <option value="AHPHANA">AHPHANA</option>
+                        <option value="DAOUNA">DAOUNA</option>
+                        <option value="KAPAKA">KAPAKA</option>
+                        <option value="KATAKHA">KATAKHA</option>
+                        <option value="KAWANA">KAWANA</option>
+                        <option value="MANYANA">MANYANA</option>
+                        <option value="NATALA">NATALA</option>
+                        <option value="NYALAPA">NYALAPA</option>
+                        <option value="PAKHANA">PAKHANA</option>
+                        <option value="PAKHATA">PAKHATA</option>
+                        <option value="PATALA">PATALA</option>
+                        <option value="PATASA">PATASA</option>
+                        <option value="PATATA">PATATA</option>
+                        <option value="PHAMANA">PHAMANA</option>
+                        <option value="TANGANA">TANGANA</option>
+                        <option value="THAKANA">THAKANA</option>
+                        <option value="THANAPA">THANAPA</option>
+                        <option value="THAWATA">THAWATA</option>
+                        <option value="WAMANA">WAMANA</option>
+                        <option value="YATANA">YATANA</option>
+                        <option value="YATAYA">YATAYA</option>
+                        <option value="ZAKANA">ZAKANA</option>
+                        <option value="MALANA">MALANA</option>
+                        <option value="PAMANA">PAMANA</option>
+                        <option value="PATANA">PATANA</option>
+                        <option value="HTATAPA">HTATAPA</option>
+                        <option value="RATARA">RATARA</option>
+                        <option value="RAKANA">RAKANA</option>
+                        <option value="KAKANA">KAKANA</option>
+                        <option value="LAPATA">LAPATA</option>
+                        <option value="AHTANA">AHTANA</option>
+                        <option value="RATANA">RATANA</option>
+                        <option value="DAEUNA">DAEUNA</option>
+                        <option value="HPAMANA">HPAMANA</option>
+                    </select>
+                    
+                    <select onchange=" changeNRCState();" id="state8" style="display:none;">
+                        <option value="GAGANA">GAGANA</option>
+                        <option value="HTALANA">HTALANA</option>
+                        <option value="KHAMANA">KHAMANA</option>
+                        <option value="NAMANA">NAMANA</option>
+                        <option value="NGAPHANA">NGAPHANA</option>
+                        <option value="PAKHAKA">PAKHAKA</option>
+                        <option value="PAPHANA">PAPHANA</option>
+                        <option value="SALANA">SALANA</option>
+                        <option value="SAMANA">SAMANA</option>
+                        <option value="SAPAWA">SAPAWA</option>
+                        <option value="SAPHANA">SAPHANA</option>
+                        <option value="SATAYA">SATAYA</option>
+                        <option value="TATAKA">TATAKA</option>
+                        <option value="THAYANA">THAYANA</option>
+                        <option value="YANAKHA">YANAKHA</option>
+                        <option value="YASAKA">YASAKA</option>
+                        <option value="AHLANA">AHLANA</option>
+                        <option value="HSAPHANA">HSAPHANA</option>
+                        <option value="MAKANA">MAKANA</option>
+                        <option value="MAHTANA">MAHTANA</option>
+                        <option value="KAMANA">KAMANA</option>
+                        <option value="MALANA">MALANA</option>
+                        <option value="MAMANA">MAMANA</option>
+                        <option value="RANAKHA">RANAKHA</option>
+                        <option value="THARANA">THARANA</option>
+                        <option value="PAMANA">PAMANA</option>
+                        <option value="HSAPAWA">HSAPAWA</option>
+                        <option value="MATHANA">MATHANA</option>
+                        <option value="SAPAWA">SAPAWA</option>
+                        <option value="MATANA">MATANA</option>
+                        <option value="MABANA">MABANA</option>
+                        <option value="YENAKHA">YENAKHA</option>
+                        <option value="RASAKA">RASAKA</option>
+                        <option value="HSAMANA">HSAMANA</option>
+                        <option value="KAHTANA">KAHTANA</option>
+                    </select>
+                    
+                    <select onchange=" changeNRCState();" id="state9" style="display:none;">
+                        <option value="AHMAYA">AHMAYA</option>
+                        <option value="AHMAZA">AHMAZA</option>
+                        <option value="AUTATHA">AUTATHA</option>
+                        <option value="DAKHATHA">DAKHATHA</option>
+                        <option value="KAPATA">KAPATA</option>
+                        <option value="KASANA">KASANA</option>
+                        <option value="KHAAHZA">KHAAHZA</option>
+                        <option value="KHAMASA">KHAMASA</option>
+                        <option value="LAWANA">LAWANA</option>
+                        <option value="MAHAMA">MAHAMA</option>
+                        <option value="MAHTALA">MAHTALA</option>
+                        <option value="MANAMA">MANAMA</option>
+                        <option value="MANATA">MANATA</option>
+                        <option value="MATAYA">MATAYA</option>
+                        <option value="MATHANA">MATHANA</option>
+                        <option value="MAYAMA">MAYAMA</option>
+                        <option value="NAHTAKA">NAHTAKA</option>
+                        <option value="NGATHAYA">NGATHAYA</option>
+                        <option value="NGAZANA">NGAZANA</option>
+                        <option value="NYAOUNA">NYAOUNA</option>
+                        <option value="PABANA">PABANA</option>
+                        <option value="PABATHA">PABATHA</option>
+                        <option value="PAKAKHA">PAKAKHA</option>
+                        <option value="PAOULA">PAOULA</option>
+                        <option value="PATHAKA">PATHAKA</option>
+                        <option value="SAKATA">SAKATA</option>
+                        <option value="TAKATA">TAKATA</option>
+                        <option value="TATAOU">TATAOU</option>
+                        <option value="TATHANA">TATHANA</option>
+                        <option value="THAPAKA">THAPAKA</option>
+                        <option value="THASANA">THASANA</option>
+                        <option value="WATANA">WATANA</option>
+                        <option value="YAMATHA">YAMATHA</option>
+                        <option value="ZABATHA">ZABATHA</option>
+                        <option value="ZAYATHA">ZAYATHA</option>
+                        <option value="PAMANA">PAMANA</option>
+                        <option value="SAKANA">SAKANA</option>
+                        <option value="NYAUNA">NYAUNA</option>
+                        <option value="MAKHANA">MAKHANA</option>
+                        <option value="AHMARA">AHMARA</option>
+                        <option value="MALANA">MALANA</option>
+                        <option value="TAKANA">TAKANA</option>
+                        <option value="KAHSANA">KAHSANA</option>
+                        <option value="RAMATHA">RAMATHA</option>
+                        <option value="KaPaTa">KaPaTa</option>
+                        <option value="MAKHANA">MAKHANA</option>
+                        <option value="NGATHARA">NGATHARA</option>
+                        <option value="MATARA">MATARA</option>
+                        <option value="PAULA">PAULA</option>
+                        <option value="TATHANA">TATHANA</option>
+                        <option value="MAMANA">MAMANA</option>
+                        <option value="TATHANA">TATHANA</option>
+                        <option value="MAYATA">MAYATA</option>
+                        <option value="KAPATA">KAPATA</option>
+                        <option value="ZABATHA">ZABATHA</option>
+                        <option value="PAMANA">PAMANA</option>
+                        <option value="MAKANA">MAKANA</option>
+                        <option value="KAAHZA">KAAHZA</option>
+                        <option value="TASANA">TASANA</option>
+                        <option value="TATAU">TATAU</option>
+                        <option value="OUTATHA">OUTATHA</option>
+                        <option value="AHMARA">AHMARA</option>
+                        <option value="PATHAKA">PATHAKA</option>
+                        <option value="KAMANA">KAMANA</option>
+                        <option value="UTATHA">UTATHA</option>
+                      </select>
+                    
+                      <select onchange=" changeNRCState();" id="state10" style="display:none;">
+                        <option value="BALANA">BALANA</option>
+                        <option value="KAHTANA">KAHTANA</option>
+                        <option value="KAKHAMA">KAKHAMA</option>
+                        <option value="KHASANA">KHASANA</option>
+                        <option value="KHAZANA">KHAZANA</option>
+                        <option value="MADANA">MADANA</option>
+                        <option value="MALAMA">MALAMA</option>
+                        <option value="PAMANA">PAMANA</option>
+                        <option value="THAHTANA">THAHTANA</option>
+                        <option value="THAPHAYA">THAPHAYA</option>
+                        <option value="YAMANA">YAMANA</option>
+                        <option value="RAMANA">RAMANA</option>
+                        <option value="THAPHARA">THAPHARA</option>
+                        <option value="MADANA">MADANA</option>
+                        <option value="KHAZANA">KHAZANA</option>
+                        <option value="LAMANA">LAMANA</option>
+                        <option value="KAMARA">KAMARA</option>
+                    </select>
+                    
+                    <select onchange=" changeNRCState();" id="state11" style="display:none;">
+                        <option value="BATHATA">BATHATA</option>
+                        <option value="GAMANA">GAMANA</option>
+                        <option value="KAPHANA">KAPHANA</option>
+                        <option value="MAAHTA">MAAHTA</option>
+                        <option value="MAOUNA">MAOUNA</option>
+                        <option value="PANAKA">PANAKA</option>
+                        <option value="PANATA">PANATA</option>
+                        <option value="SATANA">SATANA</option>
+                        <option value="TAPAWA">TAPAWA</option>
+                        <option value="THATANA">THATANA</option>
+                        <option value="YABANA">YABANA</option>
+                        <option value="YATHATA">YATHATA</option>
+                        <option value="MATANA">MATANA</option>
+                        <option value="KATANA">KATANA</option>
+                        <option value="MAUNA">MAUNA</option>
+                        <option value="PATANA">PATANA</option>
+                        <option value="RATHATA">RATHATA</option>
+                        <option value="RAVANA">RAVANA</option>
+                        <option value="KAHPANA">KAHPANA</option>
+                        <option value="AHMANA">AHMANA</option>
+                        <option value="TAKANA">TAKANA</option>
+                        <option value="MAPANA">MAPANA</option>
+                        <option value="MAPATA">MAPATA</option>
+                        <option value="LAKANA">LAKANA</option>
+                        <option value="KATALA">KATALA</option>
+                        <option value="KATANA">KATANA</option>
+                        <option value="MAAHNA">MAAHNA</option>
+                        <option value="RABANA">RABANA</option>
+                    </select>
+                    
+                    <select onchange=" changeNRCState();" id="state12" style="display:none;">
+                        <option value="AHLANA">AHLANA</option>
+                        <option value="AHSANA">AHSANA</option>
+                        <option value="BAHANA">BAHANA</option>
+                        <option value="BATAHTA">BATAHTA</option>
+                        <option value="DAGAMA">DAGAMA</option>
+                        <option value="DAGANA">DAGANA</option>
+                        <option value="DAGASA">DAGASA</option>
+                        <option value="DAGATA">DAGATA</option>
+                        <option value="DAGAYA">DAGAYA</option>
+                        <option value="DALANA">DALANA</option>
+                        <option value="DAPANA">DAPANA</option>
+                        <option value="HTATAPA">HTATAPA</option>
+                        <option value="KAKAKA">KAKAKA</option>
+                        <option value="KAKHAKA">KAKHAKA</option>
+                        <option value="KAMATA">KAMATA</option>
+                        <option value="KAMAYA">KAMAYA</option>
+                        <option value="KHAYANA">KHAYANA</option>
+                        <option value="LAMATA">LAMATA</option>
+                        <option value="LATHANA">LATHANA</option>
+                        <option value="LATHAYA">LATHAYA</option>
+                        <option value="MAGADA">MAGADA</option>
+                        <option value="MAGATA">MAGATA</option>
+                        <option value="MAYAKA">MAYAKA</option>
+                        <option value="OUKAMA">OUKAMA</option>
+                        <option value="OUKATA">OUKATA</option>
+                        <option value="PABATA">PABATA</option>
+                        <option value="PAZATA">PAZATA</option>
+                        <option value="SAKAKHA">SAKAKHA</option>
+                        <option value="SAKANA">SAKANA</option>
+                        <option value="SAKHANA">SAKHANA</option>
+                        <option value="TAMANA">TAMANA</option>
+                        <option value="TATAHTA">TATAHTA</option>
+                        <option value="THAGAKA">THAGAKA</option>
+                        <option value="THAKATA">THAKATA</option>
+                        <option value="THAKHANA">THAKHANA</option>
+                        <option value="THALANA">THALANA</option>
+                        <option value="YAPATHA">YAPATHA</option>
+                        <option value="LAMATA">LAMATA</option>
+                        <option value="LAMANA">LAMANA</option>
+                        <option value="TAKANA">TAKANA</option>
+                        <option value="DAGARA">DAGARA</option>
+                        <option value="UKATA">UKATA</option>
+                        <option value="LAKANA">LAKANA</option>
+                        <option value="KAMANA">KAMANA</option>
+                        <option value="KATANA">KATANA</option>
+                        <option value="LAMANA">LAMANA</option>
+                        <option value="MARAKA">MARAKA</option>
+                        <option value="HSAKAKHA">HSAKAKHA</option>
+                        <option value="UKAMA">UKAMA</option>
+                        <option value="MABANA">MABANA</option>
+                        <option value="RAPATHA">RAPATHA</option>
+                        <option value="AISANA">AISANA</option>
+                        <option value="LAKANA">LAKANA</option>
+                        <option value="RAKANA">RAKANA</option>
+                        <option value="MAGADA">MAGADA</option>
+                        <option value="MARAKA">MARAKA</option>
+                        <option value="MARAKA">MARAKA</option>
+                        <option value="MARAKA">MARAKA</option>
+                        <option value="KAMARA">KAMARA</option>
+                        <option value="KHARANA">KHARANA</option>
+                        <option value="LATHAYA">LATHAYA</option>
+                        <option value="DAGAHSA">DAGAHSA</option>
+                        <option value="KATATA">KATATA</option>
+                        <option value="YAKANA">YAKANA</option>
+                        <option value="LARAYA">LARAYA</option>
+                        <option value="TATANA">TATANA</option>
+                        <option value="MABANA">MABANA</option>
+                    </select>
+                    
+                    <select onchange=" changeNRCState();" id="state13" style="display:none;">
+                        <option value="AHPANA">AHPANA</option>
+                        <option value="AHTANA">AHTANA</option>
+                        <option value="AHTHAYA">AHTHAYA</option>
+                        <option value="HAHANA">HAHANA</option>
+                        <option value="HAMANA">HAMANA</option>
+                        <option value="HAPANA">HAPANA</option>
+                        <option value="HAPATA">HAPATA</option>
+                        <option value="KAHANA">KAHANA</option>
+                        <option value="KALADA">KALADA</option>
+                        <option value="KALAHTA">KALAHTA</option>
+                        <option value="KALATA">KALATA</option>
+                        <option value="KATALA">KATALA</option>
+                        <option value="KATANA">KATANA</option>
+                        <option value="KATATA">KATATA</option>
+                        <option value="KATHANA">KATHANA</option>
+                        <option value="KHALANA">KHALANA</option>
+                        <option value="KHAYAHA">KHAYAHA</option>
+                        <option value="LAKANA">LAKANA</option>
+                        <option value="LAKHANA">LAKHANA</option>
+                        <option value="LAKHATA">LAKHATA</option>
+                        <option value="LALANA">LALANA</option>
+                        <option value="LAYANA">LAYANA</option>
+                        <option value="MABANA">MABANA</option>
+                        <option value="MAHAYA">MAHAYA</option>
+                        <option value="MAHTANA">MAHTANA</option>
+                        <option value="MAHTATA">MAHTATA</option>
+                        <option value="MAKATA">MAKATA</option>
+                        <option value="MAKHANA">MAKHANA</option>
+                        <option value="MAKHATA">MAKHATA</option>
+                        <option value="MALATA">MALATA</option>
+                        <option value="MAMAHTA">MAMAHTA</option>
+                        <option value="MAMATA">MAMATA</option>
+                        <option value="MANANA">MANANA</option>
+                        <option value="MANGANA">MANGANA</option>
+                        <option value="MAPANA">MAPANA</option>
+                        <option value="MAPATA">MAPATA</option>
+                        <option value="MAPHANA">MAPHANA</option>
+                        <option value="MAPHATA">MAPHATA</option>
+                        <option value="MARATA">MARATA</option>
+                        <option value="MASANA">MASANA</option>
+                        <option value="MASATA">MASATA</option>
+                        <option value="MAHSATA">MAHSATA</option>
+                        <option value="MATATA">MATATA</option>
+                        <option value="MAYAHTA">MAYAHTA</option>
+                        <option value="MAYANA">MAYANA</option>
+                        <option value="MAYATA">MAYATA</option>
+                        <option value="NAHSANA">NAHSANA</option>
+                        <option value="NAKHANA">NAKHANA</option>
+                        <option value="NAKHATA">NAKHATA</option>
+                        <option value="NAMATA">NAMATA</option>
+                        <option value="NAPHANA">NAPHANA</option>
+                        <option value="NASANA">NASANA</option>
+                        <option value="NATAYA">NATAYA</option>
+                        <option value="NYAYANA">NYAYANA</option>
+                        <option value="PALANA">PALANA</option>
+                        <option value="PALATA">PALATA</option>
+                        <option value="PAPAKA">PAPAKA</option>
+                        <option value="PASANA">PASANA</option>
+                        <option value="PASATA">PASATA</option>
+                        <option value="PATAYA">PATAYA</option>
+                        <option value="PAWANA">PAWANA</option>
+                        <option value="PHAKHANA">PHAKHANA</option>
+                        <option value="SASANA">SASANA</option>
+                        <option value="TAKANA">TAKANA</option>
+                        <option value="TAKHALA">TAKHALA</option>
+                        <option value="TALANA">TALANA</option>
+                        <option value="TAMANYA">TAMANYA</option>
+                        <option value="TATANA">TATANA</option>
+                        <option value="TAYANA">TAYANA</option>
+                        <option value="THANANA">THANANA</option>
+                        <option value="YANGANA">YANGANA</option>
+                        <option value="YANYANA">YANYANA</option>
+                        <option value="YASANA">YASANA</option>
+                        <option value="KAMANA">KAMANA</option>
+                        <option value="LARANA">LARANA</option>
+                        <option value="KALANA">KALANA</option>
+                        <option value="NYARANA">NYARANA</option>
+                        <option value="KAKHANA">KAKHANA</option>
+                        <option value="THAPANA">THAPANA</option>
+                        <option value="LARANA">LARANA</option>
+                        <option value="TAKANA">TAKANA</option>
+                        <option value="HSAHSANA">HSAHSANA</option>
+                        <option value="RASANA">RASANA</option>
+                        <option value="MAKANA">MAKANA</option>
+                    </select>
+                    
+                    <select onchange=" changeNRCState();" id="state14" style="display:none;">
+                        <option value="AHGAPA">AHGAPA</option>
+                        <option value="AHMANA">AHMANA</option>
+                        <option value="AHMATA">AHMATA</option>
+                        <option value="BAKALA">BAKALA</option>
+                        <option value="DADAYA">DADAYA</option>
+                        <option value="DANAPHA">DANAPHA</option>
+                        <option value="HAKAKA">HAKAKA</option>
+                        <option value="HATHATA">HATHATA</option>
+                        <option value="KAKAHTA">KAKAHTA</option>
+                        <option value="KAKANA">KAKANA</option>
+                        <option value="KAKHANA">KAKHANA</option>
+                        <option value="KALANA">KALANA</option>
+                        <option value="KAPANA">KAPANA</option>
+                        <option value="LAMANA">LAMANA</option>
+                        <option value="LAPATA">LAPATA</option>
+                        <option value="MAAHNA">MAAHNA</option>
+                        <option value="MAAHPA">MAAHPA</option>
+                        <option value="MAMAKA">MAMAKA</option>
+                        <option value="NGAPATA">NGAPATA</option>
+                        <option value="NGASANA">NGASANA</option>
+                        <option value="NGATHAKHA">NGATHAKHA</option>
+                        <option value="NGAYAKA">NGAYAKA</option>
+                        <option value="NYATANA">NYATANA</option>
+                        <option value="PASALA">PASALA</option>
+                        <option value="PATANA">PATANA</option>
+                        <option value="PATHAAH">PATHAAH</option>
+                        <option value="PATHANA">PATHANA</option>
+                        <option value="PATHAYA">PATHAYA</option>
+                        <option value="PHAPANA">PHAPANA</option>
+                        <option value="THAPANA">THAPANA</option>
+                        <option value="WAKHAMA">WAKHAMA</option>
+                        <option value="YATHAYA">YATHAYA</option>
+                        <option value="ZALANA">ZALANA</option>
+                        <option value="MAMANA">MAMANA</option>
+                        <option value="RAKANA">RAKANA</option>
+                        <option value="DADARA">DADARA</option>
+                        <option value="PATHARA">PATHARA</option>
+                        <option value="MAMANA">MAMANA</option>
+                        <option value="DANAPHA">DANAPHA</option>
+                        <option value="HPAPANA">HPAPANA</option>
+                        <option value="NGARAKA">NGARAKA</option>
+                    </select>
+                    
+                    <select class="o_website_form_input" id="nrceng3" name="x_nrc3en" onchange=" checkNRCValid();" style="font-family:Pyidaungsu; border-radius:0.25rem; height:30px; width:12%;">
+                        <option id="N">N</option>
+                        <option id="E">E</option>
+                        <option id="P">P</option>
+                      </select>
+                    
+                      <input class="mob o_website_form_input" id="nrceng4" maxlength="6" name="x_nrc4en" 
+                      oninput="
+                      if (this.value.length > this.maxLength)
+                      this.value = this.value.slice(0, this.maxLength);
+                       checkNRCValid();"
+                      required style="width:40%; font-family:Pyidaungsu; line-height:27px; 
+                      border:1px solid #ced4da; border-radius:0.25rem;" type="number">
+                    <br>
+                    <div style="padding-top:2px;display:none;">
+                    <span class="padding-right:9%">Checking NRC</span>
+                    <input class="o_website_form_input" id="demo" name="x_nrc_no_en" readonly="true" style="font-family:Pyidaungsu; width:65%;" type="text" value="">
+                    </div>
+                    </div>
+                    <script>
+                        function checkNRCValid(){
+                        var y = document.getElementById('btnSubmit').hasAttribute('disabled');
+                        var newnrc = document.getElementById('demo').value;
+                        var ele = document.getElementById('nrcalert');
+                        var pleng = document.getElementById('plen').value;
+                        var oldhas = 'False';
+                        var disflag = document.getElementById('disflag1').value;
+                        var text = document.getElementById("nrceng4").value;
+                        var msg = /^\d{6,6}$/;
+                        var i = 1;
+                        if(text.match(msg)){
+                        document.getElementById('nrcflag1').value = 'False';
+                        var nrcflag = document.getElementById('nrcflag1').value;
+                        var nrcmmflag = document.getElementById('nrcmmflag1').value;
+                        document.getElementById('nrceng4').style.borderColor = "#d1dcf0";
+                        if (!nrcmmflag & !disflag) {
+                        document.getElementById('btnSubmit').disabled = false;
+                        }
+                        
+                        while(oldhas == 'False' & i <= pleng){
+                        var exnrc = document.getElementById('oldnrc'+i).value;
+                        if(newnrc == exnrc){
+                        document.getElementById('nrcflag1').value = 'True';
+                        document.getElementById('btnSubmit').disabled = true;
+                        oldhas = 'True';
+                        break;                   
+                        } 
+                        i=i+1;
+                        }
+                        if (oldhas == 'True' & disflag == 'False'){
+                        ele.innerText = 'This NRC Number is already exist';
+                        ele.style.color = 'red';
+                        }
+                        if (oldhas == 'True' & disflag == 'True'){
+                        ele.innerText = 'Rechoose discipline and recheck nrc';
+                        ele.style.color = 'red';
+                        }
+                        if (oldhas == 'False' & disflag == 'False' & nrcflag == 'False' & nrcmmflag == 'False'){
+                        ele.innerText = ' ';
+                        if(y){
+                        document.getElementById('btnSubmit').removeAttribute('disabled');
+                        }
+                        }
+                        if (oldhas == 'False' & nrcflag == 'False' & nrcmmflag == 'False' & disflag == 'True'){
+                        ele.innerText = 'Rechoose discipline';
+                        ele.style.color = 'red';
+                        }
+                        }
+                        else
+                        {
+                        document.getElementById('nrcflag1').value = 'True';
+                        document.getElementById('nrceng4').style.borderColor = "red";
+                        document.getElementById('btnSubmit').disabled = true;
+                        }
+                      
+                        };
+                      </script>
+            </div>
+        </div>
+    </div>
+        <div class="mb-3" style="position: relative;">
+            <label for="university" class="form-label">Select Specialty<span class="text-danger">*</span></label>
+            <select id="university"  class="form-select form-select-sm" aria-label=".form-select-sm example" required style="z-index: 10;">
+                <option selected disabled>Choose Specialty</option>
+                <option value="cardiology">Cardiology</option>
+                <option value="dermatology">Dermatology</option>
+                <option value="neurology">Neurology</option>
+                <option value="orthopedics">Orthopedics</option>
+                <option value="pediatrics">Pediatrics</option>
+                <option value="psychiatry">Psychiatry</option>
+                <option value="radiology">Radiology</option>
+                <option value="surgery">Surgery</option>
+                <option value="urology">Urology</option>
+            </select>
+        </div>
+        
+
+        <div class="mb-3">
+            <label for="telNo" class="form-label">Phone No. (English)<span class="text-danger">*</span></label>
+            <input type="text" id="telNo" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+            <label for="sign" class="form-label"> disease sign<span class="text-danger">*</span></label>
+            <input type="text" id="disease" class="form-control" required>
+        </div>
+        <button type="submit" class="btn btn-primary mt-4 w-100">Submit</button>
+        <!-- Add a submit button if needed -->
+    </form>
+</div>
+
+<script src="../js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

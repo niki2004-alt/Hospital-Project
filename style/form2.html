@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <title>Contact Us</title>
+    <style>
+        body {
+            background-color: #e9ecef; /* Light background for the whole page */
+            font-family: 'Arial', sans-serif; /* Clean, modern font */
+        }
+
+        .form-container {
+            max-width: 600px; /* Set maximum width for the form */
+            margin: 50px auto; /* Center the form on the page */
+            padding: 40px; /* Add padding around the form */
+            background-color: #ffffff; /* White background for the form */
+            border-radius: 12px; /* Rounded corners */
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+        }
+
+        h2 {
+            color: #343a40; /* Dark text for the heading */
+            text-align: center; /* Centered heading */
+            margin-bottom: 30px; /* Space below heading */
+            font-weight: 700; /* Bold heading */
+        }
+
+        .form-group label {
+            font-weight: 600; /* Bold labels */
+        }
+
+        .form-control {
+            border-radius: 10px; /* Rounded input fields */
+            transition: border-color 0.3s ease; /* Smooth transition */
+        }
+
+        .form-control:focus {
+            border-color: #007bff; /* Blue border color on focus */
+            box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Blue glow on focus */
+        }
+
+        .btn-primary {
+            background-color: #007bff; /* Primary button color */
+            border-radius: 10px; /* Rounded button */
+            transition: background-color 0.3s ease; /* Smooth transition */
+        }
+
+        .btn-primary:hover {
+            background-color: #0056b3; /* Darker blue on hover */
+        }
+
+        .form-text {
+            font-size: 0.85rem; /* Smaller font for hints */
+            color: #6c757d; /* Light gray text */
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Contact Us</h2>
+        <form>
+            <div class="row mb-3">
+                <div class="col">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" name="name" placeholder="Enter your name" required>
+                    <div class="form-text">Your name is required.</div>
+                </div>
+                <div class="col">
+                    <label for="location" class="form-label">Location</label>
+                    <input type="text" class="form-control" id="location" name="location" placeholder="Enter your location" required>
+                    <div class="form-text">Please specify your location.</div>
+                </div>
+            </div>
+            <div class="row mb-3">
+                <div class="col">
+                    <label for="phone" class="form-label">Phone</label>
+                    <input type="tel" class="form-control" id="phone" name="phone" placeholder="Enter your phone number" required>
+                    <div class="form-text">Your phone number will be kept private.</div>
+                </div>
+                <div class="col">
+                    <label for="subject" class="form-label">Subject</label>
+                    <input type="text" class="form-control" id="subject" name="subject" placeholder="Subject of your message" required>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" name="message" placeholder="Type your message here..." rows="5" required></textarea>
+            </div>
+            <div class="mb-3">
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </div>
+        </form>
+    </div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script src="../js/popper.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+</body>
+</html>

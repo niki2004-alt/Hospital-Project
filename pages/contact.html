@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collapsible Content via Navbar Brand</title>
+
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,0,0">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../style/contact.css">
+    <!-- Include Flatpickr CSS and JS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+
+
+</head>
+
+<body>
+
+    <div class="warp">
+        <header>
+            <div class="container-fluid header fixed-top  bg-white w-100 m-0">
+                <div class="d-flex  justify-content-between h align-items-center">
+                    <div class="logo d-flex align-items-center">
+                        <img src="../images/cross.webp" alt="Logo" style="height: 35px; width: 30px; margin-right: 0px;">
+                        <h1 class="m-0" id="logo1">Healthy Life</h1>
+                    </div>
+                    
+                    <div class="header-info d-flex">
+                        <div class="info-item d-flex align-items-center me-3">
+                            <i class="fa fa-phone me-2 animated-icon" style="font-size:25px"></i>
+                            <p><b>EMERGENCY</b><br>09-755 512 445</p>
+                        </div>
+                        <div class="info-item d-flex align-items-center me-3">
+                            <i class="fa fa-clock me-2 animated-icon" style="font-size:25px"></i>
+                            <p><b>WORK HOUR</b><br>24 HOURS</p>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <nav class="navbar fixed-top  navbar-expand-lg" id="nav">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon "></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-2 ">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="../index_final.html">Home</a>
+                        </li>
+
+                        <!-- About with Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                About
+                            </a>
+                            <ul class="dropdown-menu m-0 color-none" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item d-lg-block" href="#">New & Event</a></li>
+                                <li><a class="dropdown-item" href="#">Health Practial</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./FAQ.html">FAQ</a>
+                        </li>
+                        <!-- Language Dropdown with Flags -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="languageDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Language
+                            </a>
+                            <ul class="dropdown-menu m-0 color-none" aria-labelledby="languageDropdown">
+                                <li><a class="dropdown-item" href="#"><img src="./images/usa_flag1png.png" alt="USA"
+                                            class="me-2" style="width:20px;"> English</a></li>
+                                <li><a class="dropdown-item" href="#"><img src="./images/myanmar_flagpng.png"
+                                            alt="Myanmar" class="me-2" style="width:20px;"> Myanmar</a></li>
+
+
+                            </ul>
+                        </li>
+
+                    </ul>
+                    <!-- Search bar with icon -->
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" id="search-bar" type="search" placeholder="Search"
+                            aria-label="Search">
+                        <button class="btn btn-outline-success " id="search" type="submit">Search</button>
+                        <i class="fa fa-phone ms-3 phone-icon" style="font-size:24px"></i>
+                        <i class="fa fa-envelope ms-3 email-icon" style="font-size:24px"></i>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <main>
+        <div class="contact-section d-flex align-items-center justify-content-center">
+            <div class="contact-card">
+                <div class="form-container">
+                    <h2 class="contact-title">Contact us</h2>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="col">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" class="form-control" id="name" placeholder="Your name" required>
+                                <span class="error-message" id="nameError"></span>
+                            </div>
+                            <div class="col">
+                                <label for="age" class="form-label">Age</label>
+                                <input type="number" class="form-control" id="age" placeholder="Your age" required min="1">
+                                <span class="error-message" id="ageError"></span>
+                            </div>
+                        </div>
+    
+                        <div class="form-row">
+                            <div class="col">
+                                <label for="date" class="form-label">Preferred Date</label>
+                                <input type="date" class="form-control" id="date" required>
+                                <span class="error-message" id="dateError"></span>
+                            </div>
+                            <div class="col">
+                                <label for="nrc" class="form-label">NRC</label>
+                                <input type="text" class="form-control" id="nrc" placeholder="Your NRC" required>
+                                <span class="error-message" id="nrcError"></span>
+                            </div>
+                        </div>
+    
+                        <div class="form-row">
+                            <div class="col">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" id="phone" placeholder="Phone number" required maxlength="10">
+                                <span class="error-message" id="phoneError"></span>
+                            </div>
+                            <div class="col">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" placeholder="Your email" required>
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" class="form-control" id="subject" placeholder="Subject" required>
+                            <span class="error-message" id="subjectError"></span>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="3" placeholder="Your message" required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+    
+                        <button type="submit" class="btn btn-primary mt-4 w-100">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    
+    <script>
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+        // Prevent form submission
+        event.preventDefault();
+        
+        // Clear previous error messages
+        document.querySelectorAll('.error-message').forEach(el => el.textContent = '');
+    
+        // Form elements
+        const name = document.getElementById("name").value.trim();
+        const age = parseInt(document.getElementById("age").value.trim());
+        const date = document.getElementById("date").value.trim();
+        const nrc = document.getElementById("nrc").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const subject = document.getElementById("subject").value.trim();
+        const message = document.getElementById("message").value.trim();
+    
+       // Validation flags
+    let isValid = true;
+
+        // Name validation - at least 2 characters, letters and spaces only
+        const namePattern = /^[a-zA-Z\s]{2,}$/;
+        if (!namePattern.test(name)) {
+            document.getElementById("nameError").textContent = "Name must be at least 2 characters and contain only letters and spaces.";
+            isValid = false;
+        }
+
+        // Age validation
+        if (!age || age <= 0) {
+            document.getElementById("ageError").textContent = "Please enter a valid age greater than 0.";
+            isValid = false;
+        }
+    
+        // Date validation
+        if (!date) {
+            document.getElementById("dateError").textContent = "Please select a preferred date.";
+            isValid = false;
+        }
+    
+        // NRC validation
+        if (!nrc) {
+            document.getElementById("nrcError").textContent = "NRC is required.";
+            isValid = false;
+        }
+    
+        // Phone validation
+        if (phone.length !== 10 || !/^\d+$/.test(phone)) {
+            document.getElementById("phoneError").textContent = "Phone number must be exactly 10 digits.";
+            isValid = false;
+        }
+    
+        // Email validation
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(email)) {
+            document.getElementById("emailError").textContent = "Please enter a valid email address.";
+            isValid = false;
+        }
+    
+        // Subject validation - at least 5 characters and 2 unique words
+        const uniqueWordsInSubject = new Set(subject.toLowerCase().match(/\b\w+\b/g));
+        if (subject.length < 5 || uniqueWordsInSubject.size < 2) {
+            document.getElementById("subjectError").textContent = "Subject must be at least 5 characters and contain at least 2 unique words.";
+            isValid = false;
+        }
+    
+        // Message validation - at least 15 characters and 3 unique words
+        const uniqueWordsInMessage = new Set(message.toLowerCase().match(/\b\w+\b/g));
+        if (message.length < 15 || uniqueWordsInMessage.size < 3) {
+            document.getElementById("messageError").textContent = "Message must be at least 15 characters and contain at least 3 unique words.";
+            isValid = false;
+        }
+    
+        // Submit if valid
+        if (isValid) {
+            document.getElementById("contactForm").submit();
+        }
+    });
+    </script>
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="footer-letter">
+                    <h2>LOGO Hospital Name</h2>
+                    <p>Leading the way in medical excellence with trusted and compassionate care,<br>ensuring the
+                        highest standards of treatment for your well-being.</p>
+                </div>
+            </div>
+            <div class="footer-center">
+                <h2>IMPORTANT LINKS</h2>
+                <ul>
+                    <li><a href="#">APPOINTMENT</a></li>
+                    <li><a href="#">SERVICE</a></li>
+                    <li><a href="#">ABOUT US</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-right">
+                <h2>Contact Us</h2>
+                <p>Call: 09235888200</p>
+                <p>E-mail: <a href="mailto:EPDAcademy@gmail.com">EPDAcademy@gmail.com</a></p>
+                <p>Address: Bahan, Yuzana Tower</p>
+                <div class="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15277.629479075264!2d96.14424743157556!3d16.806134985116298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1ed3dbd488633%3A0x1e0ee7ac1788094c!2sYUZANA%20TOWER!5e0!3m2!1sen!2smm!4v1721320210397!5m2!1sen!2smm"
+                        width="230" height="150" style="border:1px; margin-right: 300px; color: whitesmoke;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="footer-icons">
+            <p class="copyright">&copy;2024 All Rights Reserved To Hospital Name</p>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-facebook-messenger"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+    </footer>
+    <!-- Add Bootstrap CSS and JS -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+
+</body>
+
+</html>
